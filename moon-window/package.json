@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-moon-window",
+  "version": "0.1.0",
+  "description": "Slide a normalized moon-cycle model to calculate illumination and draw its matching visible light geometry.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "moon-window.css",
+    "moon-window.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "moon-window"
+  }
+}
