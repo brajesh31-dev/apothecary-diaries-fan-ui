@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-courtyard-appointments",
+  "version": "0.1.0",
+  "description": "Enter a model appointment and detect actual interval conflicts against a fictional palace schedule.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "courtyard-appointments.css",
+    "courtyard-appointments.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "courtyard-appointments"
+  }
+}
