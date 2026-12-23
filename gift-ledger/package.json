@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-gift-ledger",
+  "version": "0.1.0",
+  "description": "Allocate decorated fictional gift crates within a shared 12-slot storage capacity.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gift-ledger.css",
+    "gift-ledger.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "gift-ledger"
+  }
+}
