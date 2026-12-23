@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-witness-timeline",
+  "version": "0.1.0",
+  "description": "Insert fictional witness events, sort by actual time, and reverse the most recent addition.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "witness-timeline.css",
+    "witness-timeline.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "witness-timeline"
+  }
+}
