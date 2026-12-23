@@ -1,0 +1,5 @@
+# Scroll Bookmark
+
+Move an actual model bookmark through a fictional manuscript, save a page and restore it in this session.
+
+Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional educational UI with no medical or poison advice.
