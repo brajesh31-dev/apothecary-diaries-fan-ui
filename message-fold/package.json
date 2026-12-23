@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-message-fold",
+  "version": "0.1.0",
+  "description": "Experiment with a toy Caesar shift on Latin letters, preserving punctuation and case. Decode the same text with a reversible setting.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "message-fold.css",
+    "message-fold.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "message-fold"
+  }
+}
