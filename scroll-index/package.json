@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-scroll-index",
+  "version": "0.1.0",
+  "description": "Browse invented palace archive scrolls by title, shelf and page count; choose a scroll to reveal its recorded details.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "scroll-index.css",
+    "scroll-index.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "scroll-index"
+  }
+}
