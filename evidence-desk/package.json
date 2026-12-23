@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-evidence-desk",
+  "version": "0.1.0",
+  "description": "Search fictional case evidence, filter its source, and pin a clue to the review tray.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "evidence-desk.css",
+    "evidence-desk.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "evidence-desk"
+  }
+}
