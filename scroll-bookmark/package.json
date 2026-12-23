@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-scroll-bookmark",
+  "version": "0.1.0",
+  "description": "Move an actual model bookmark through a fictional manuscript, save a page and restore it in this session.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "scroll-bookmark.css",
+    "scroll-bookmark.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "scroll-bookmark"
+  }
+}
