@@ -1,0 +1,3 @@
+# Design
+
+Court mystery manga fan anthology: deep jade lacquer, warm ochre, cream paper, muted vermilion and age-softened gold. The illustrations are original fan-inspired scenes, not official images. The gallery has a lacquered cover and stitched card edge. Each module uses tactile models directly affected by its controls: miniature shelves, clue matrices, a clock dial, patterned tiles, a decorative seal, letter papers, geometric SVGs, illuminated moon and receipt-like notes. Physical records remain fictional, and every state is local. Colors and grid structure support text labels and keyboard focus, no auto-triggered external actions, reduced motion and responsive layout. All source code is independent per chapter.
