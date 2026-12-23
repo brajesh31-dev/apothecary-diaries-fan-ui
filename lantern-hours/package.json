@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-lantern-hours",
+  "version": "0.1.0",
+  "description": "Read a fictional palace clock, shift its time by selectable quarter-hour steps, and observe calendar-day wrapping.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "lantern-hours.css",
+    "lantern-hours.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "lantern-hours"
+  }
+}
