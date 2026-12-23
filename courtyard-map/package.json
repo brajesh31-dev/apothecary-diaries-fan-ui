@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-courtyard-map",
+  "version": "0.1.0",
+  "description": "Choose two fictional palace areas, close garden paths, and find the shortest available route on a miniature map.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "courtyard-map.css",
+    "courtyard-map.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "courtyard-map"
+  }
+}
