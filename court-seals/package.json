@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-court-seals",
+  "version": "0.1.0",
+  "description": "Personalize a decorative fictional court seal with initials and geometric emblem; export the actual SVG.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "court-seals.css",
+    "court-seals.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "court-seals"
+  }
+}
