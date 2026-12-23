@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-case-notes",
+  "version": "0.1.0",
+  "description": "Create, edit, search, delete and restore original fictional case notes, then export the current text locally.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "case-notes.css",
+    "case-notes.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "case-notes"
+  }
+}
