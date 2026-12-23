@@ -1,0 +1,51 @@
+{
+  "name": "@brajesh31-dev/apothecary-diaries-fan-ui",
+  "version": "0.1.0",
+  "description": "25 original local interactive palace mystery components inspired by The Apothecary Diaries, unofficial fan project.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "evidence-desk",
+    "witness-timeline",
+    "clue-lattice",
+    "court-seals",
+    "silk-palette",
+    "courtyard-map",
+    "gift-ledger",
+    "lantern-hours",
+    "message-fold",
+    "scroll-index",
+    "garden-tiles",
+    "moon-window",
+    "tea-tray",
+    "chamber-roster",
+    "paper-measure",
+    "festival-banner",
+    "ink-comparison",
+    "lantern-queue",
+    "courtyard-appointments",
+    "case-notes",
+    "scroll-bookmark",
+    "jade-beads",
+    "room-inspection",
+    "evidence-scale",
+    "letter-press"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "components",
+    "palace-mystery",
+    "accessibility"
+  ]
+}
