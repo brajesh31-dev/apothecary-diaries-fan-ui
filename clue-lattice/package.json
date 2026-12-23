@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-clue-lattice",
+  "version": "0.1.0",
+  "description": "Cycle a fictional 3\u00d73 association matrix through unknown, excluded, and confirmed; undo or reset marks.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "clue-lattice.css",
+    "clue-lattice.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "clue-lattice"
+  }
+}
