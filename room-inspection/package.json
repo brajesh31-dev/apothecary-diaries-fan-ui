@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-room-inspection",
+  "version": "0.1.0",
+  "description": "Inspect a fictional room by completing a set of independent decorative inventory checks and exporting an exact checklist state.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "room-inspection.css",
+    "room-inspection.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "room-inspection"
+  }
+}
