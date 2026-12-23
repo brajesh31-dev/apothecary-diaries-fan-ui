@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-tea-tray",
+  "version": "0.1.0",
+  "description": "Arrange decorative cup and paper tokens on a fictional serving tray, with real empty slots and clearing.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "tea-tray.css",
+    "tea-tray.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "tea-tray"
+  }
+}
