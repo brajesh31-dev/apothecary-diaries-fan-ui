@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-chamber-roster",
+  "version": "0.1.0",
+  "description": "Allocate fictional attendants into three palace rooms with exact occupancy limits and reversible releases.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "chamber-roster.css",
+    "chamber-roster.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "chamber-roster"
+  }
+}
