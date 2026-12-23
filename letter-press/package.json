@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-letter-press",
+  "version": "0.1.0",
+  "description": "Compose a fictional court letter and apply live typography settings, color and spacing; export matching CSS.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "letter-press.css",
+    "letter-press.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "letter-press"
+  }
+}
