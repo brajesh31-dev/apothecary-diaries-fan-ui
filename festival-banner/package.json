@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-festival-banner",
+  "version": "0.1.0",
+  "description": "Draw a fictional palace festival banner using repeat count, motif and color controls; download its exact vector artwork.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "festival-banner.css",
+    "festival-banner.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "festival-banner"
+  }
+}
