@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-silk-palette",
+  "version": "0.1.0",
+  "description": "Blend two digital silk colors in a real RGB interpolation and export the selected palette values.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "silk-palette.css",
+    "silk-palette.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "silk-palette"
+  }
+}
