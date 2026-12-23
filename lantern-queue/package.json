@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-lantern-queue",
+  "version": "0.1.0",
+  "description": "Add fictional paper tickets, serve the priority-aware FIFO queue, and undo the most recent service.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "lantern-queue.css",
+    "lantern-queue.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "lantern-queue"
+  }
+}
