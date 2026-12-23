@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/apothecary-ink-comparison",
+  "version": "0.1.0",
+  "description": "Compare digital ink and paper colors using the actual WCAG contrast ratio and inspect a live type specimen.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "ink-comparison.css",
+    "ink-comparison.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
+    "directory": "ink-comparison"
+  }
+}
