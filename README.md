@@ -11,6 +11,7 @@
 - [Gallery](#gallery)
 - [Chapters](#chapters)
 - [Local installation and safe distribution](#local-installation-and-safe-distribution)
+- [Discoverability and verified deployment](#discoverability-and-verified-deployment)
 - [Architecture and instance isolation](#architecture-and-instance-isolation)
 - [Worked component recipes](#worked-component-recipes)
 - [Accessibility and visual language](#accessibility-and-visual-language)
@@ -67,6 +68,20 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 Open http://127.0.0.1:8080/ and use the chapter search, category buttons, embedded demo and standalone links. If working from a source archive, keep the relative folder tree intact. An independently installable local npm archive can be created with `npm pack . --offline --ignore-scripts` and installed without network dependencies. Source manifests are intentionally private because they contain original fan-inspired images; this prevents accidental registry publication, while permitting local pack and install. Public registry publication is reserved for the separate verified code-only edition using geometric neutral art. The source gallery remains public and all rightsholder references remain unofficial.
 
+### Public code-only edition v0.1.0
+
+The [verified public release](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/releases/tag/v0.1.0) contains 26 code-only `.tgz` archives, SHA256SUMS and package manifest. Each of the 25 independently usable components and the umbrella package was published to GitHub Packages, with exact artifact integrity verified by the [registry publishing workflow](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/actions/runs/51746242368) and public visibility independently confirmed. Install the [public umbrella](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-diaries-fan-ui) using your authorized registry session:
+
+```sh
+npm install @brajesh31-dev/apothecary-diaries-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+The source and the neutral edition contain equivalent tested interactions; only the latter's neutral geometric art belongs in the code-only packages. To install without a registry, download an explicit neutral tarball from the release and compare SHA256SUMS. Do not use the automatically generated repository source archives if you need the code-only distribution. The published v0.1.0 release is immutable; later main-branch documentation may contain more detailed guidance.
+
+## Discoverability and verified deployment
+
+The [live gallery](https://brajesh31-dev.github.io/apothecary-diaries-fan-ui/) exposes a canonical URL and accurate Open Graph/Twitter sharing metadata referencing its existing original cover. The Pages artifact has a [catalog-generated sitemap](https://brajesh31-dev.github.io/apothecary-diaries-fan-ui/sitemap.xml) with 26 valid entries (root plus every chapter). Actual [source, package, neutral browser and built artifact CI](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/actions/runs/51745760962) passed, as did [locked security audit](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/actions/runs/51745760936). This verifies a deployment, not search indexing or ranking.
+
 ## Architecture and instance isolation
 
 Each component's HTML declares native form controls and named output regions, its companion CSS owns the visual layout, and its JavaScript closure owns page-local state. The gallery embeds a component in a same-origin iframe, updates its title and standalone address, and resizes the preview to the component document. Use independent iframes for separate instances: these current source modules are standalone documents, not yet custom-element APIs. Avoid inserting their scripts into one shared DOM because selector IDs belong to each document. The new JSON catalog documents exact slugs, entries, asset references and package names verified against the source manifests. It allows tools to query the actual collection without scraping descriptive prose.
@@ -92,7 +107,13 @@ npm pack ./evidence-desk --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-evidence-desk-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-evidence-desk@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-evidence-desk@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-evidence-desk) · No illustrated source package may be published.
 
 ### Witness Timeline
 
@@ -113,7 +134,13 @@ npm pack ./witness-timeline --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-witness-timeline-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-witness-timeline@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-witness-timeline@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-witness-timeline) · No illustrated source package may be published.
 
 ### Clue Lattice
 
@@ -134,7 +161,13 @@ npm pack ./clue-lattice --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-clue-lattice-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-clue-lattice@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-clue-lattice@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-clue-lattice) · No illustrated source package may be published.
 
 ### Court Seals
 
@@ -155,7 +188,13 @@ npm pack ./court-seals --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-court-seals-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-court-seals@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-court-seals@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-court-seals) · No illustrated source package may be published.
 
 ### Silk Palette
 
@@ -176,7 +215,13 @@ npm pack ./silk-palette --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-silk-palette-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-silk-palette@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-silk-palette@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-silk-palette) · No illustrated source package may be published.
 
 ### Courtyard Map
 
@@ -197,7 +242,13 @@ npm pack ./courtyard-map --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-courtyard-map-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-courtyard-map@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-courtyard-map@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-courtyard-map) · No illustrated source package may be published.
 
 ### Gift Ledger
 
@@ -218,7 +269,13 @@ npm pack ./gift-ledger --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-gift-ledger-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-gift-ledger@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-gift-ledger@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-gift-ledger) · No illustrated source package may be published.
 
 ### Lantern Hours
 
@@ -239,7 +296,13 @@ npm pack ./lantern-hours --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-lantern-hours-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-lantern-hours@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-lantern-hours@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-lantern-hours) · No illustrated source package may be published.
 
 ### Message Fold
 
@@ -260,7 +323,13 @@ npm pack ./message-fold --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-message-fold-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-message-fold@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-message-fold@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-message-fold) · No illustrated source package may be published.
 
 ### Scroll Index
 
@@ -281,7 +350,13 @@ npm pack ./scroll-index --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-scroll-index-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-scroll-index@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-scroll-index@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-scroll-index) · No illustrated source package may be published.
 
 ### Garden Tiles
 
@@ -302,7 +377,13 @@ npm pack ./garden-tiles --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-garden-tiles-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-garden-tiles@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-garden-tiles@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-garden-tiles) · No illustrated source package may be published.
 
 ### Moon Window
 
@@ -323,7 +404,13 @@ npm pack ./moon-window --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-moon-window-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-moon-window@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-moon-window@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-moon-window) · No illustrated source package may be published.
 
 ### Tea Tray
 
@@ -344,7 +431,13 @@ npm pack ./tea-tray --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-tea-tray-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-tea-tray@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-tea-tray@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-tea-tray) · No illustrated source package may be published.
 
 ### Chamber Roster
 
@@ -365,7 +458,13 @@ npm pack ./chamber-roster --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-chamber-roster-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-chamber-roster@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-chamber-roster@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-chamber-roster) · No illustrated source package may be published.
 
 ### Paper Measure
 
@@ -386,7 +485,13 @@ npm pack ./paper-measure --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-paper-measure-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-paper-measure@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-paper-measure@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-paper-measure) · No illustrated source package may be published.
 
 ### Festival Banner
 
@@ -407,7 +512,13 @@ npm pack ./festival-banner --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-festival-banner-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-festival-banner@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-festival-banner@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-festival-banner) · No illustrated source package may be published.
 
 ### Ink Comparison
 
@@ -428,7 +539,13 @@ npm pack ./ink-comparison --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-ink-comparison-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-ink-comparison@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-ink-comparison@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-ink-comparison) · No illustrated source package may be published.
 
 ### Lantern Queue
 
@@ -449,7 +566,13 @@ npm pack ./lantern-queue --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-lantern-queue-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-lantern-queue@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-lantern-queue@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-lantern-queue) · No illustrated source package may be published.
 
 ### Courtyard Appointments
 
@@ -470,7 +593,13 @@ npm pack ./courtyard-appointments --offline --ignore-scripts --pack-destination 
 npm install --offline ./brajesh31-dev-apothecary-courtyard-appointments-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-courtyard-appointments@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-courtyard-appointments@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-courtyard-appointments) · No illustrated source package may be published.
 
 ### Case Notes
 
@@ -491,7 +620,13 @@ npm pack ./case-notes --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-case-notes-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-case-notes@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-case-notes@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-case-notes) · No illustrated source package may be published.
 
 ### Scroll Bookmark
 
@@ -512,7 +647,13 @@ npm pack ./scroll-bookmark --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-scroll-bookmark-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-scroll-bookmark@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-scroll-bookmark@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-scroll-bookmark) · No illustrated source package may be published.
 
 ### Jade Beads
 
@@ -533,7 +674,13 @@ npm pack ./jade-beads --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-jade-beads-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-jade-beads@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-jade-beads@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-jade-beads) · No illustrated source package may be published.
 
 ### Room Inspection
 
@@ -554,7 +701,13 @@ npm pack ./room-inspection --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-room-inspection-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-room-inspection@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-room-inspection@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-room-inspection) · No illustrated source package may be published.
 
 ### Evidence Scale
 
@@ -575,7 +728,13 @@ npm pack ./evidence-scale --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-evidence-scale-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-evidence-scale@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-evidence-scale@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-evidence-scale) · No illustrated source package may be published.
 
 ### Letter Press
 
@@ -596,7 +755,13 @@ npm pack ./letter-press --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-letter-press-0.1.0.tgz --ignore-scripts
 ```
 
-The code-only registry candidate, once verified and published by the authorized maintainer, uses `@brajesh31-dev/apothecary-letter-press@0.1.0` at GitHub Packages. No illustrated package may be published.
+The independently verified public code-only package installs from GitHub Packages:
+
+```sh
+npm install @brajesh31-dev/apothecary-letter-press@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-letter-press) · No illustrated source package may be published.
 
 ## Accessibility and visual language
 
