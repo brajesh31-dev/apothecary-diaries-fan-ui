@@ -1,0 +1,25 @@
+name: Genuine component improvement
+description: Suggest a useful independent interactive model or concrete enhancement
+title: "[Feature] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Problem or interaction need
+      description: Explain who needs the control, what they can do, and what the current collection lacks.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Proposed state changes and public API
+      description: Describe real inputs, outputs, boundaries, keyboard interactions and tests; avoid just renaming an existing panel.
+    validations:
+      required: true
+  - type: textarea
+    id: visual
+    attributes:
+      label: Original visual direction
+      description: Describe the palace-mystery visual metaphor, animation, and neutral code-only artwork boundary without requesting official anime assets.
+    validations:
+      required: true
