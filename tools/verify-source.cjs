@@ -1,0 +1,30 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const root=path.resolve(__dirname,'..'),catalog=require('../catalog.json'),manifest=require('../package.json');
+const read=relative=>fs.readFileSync(path.join(root,relative),'utf8');
+const hash=relative=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,relative))).digest('hex');
+const gallery=read('gallery.js');
+const rows=JSON.parse(/const chapters=(\[\[.*?\]\]),q=s=>/s.exec(gallery)?.[1]||'null');
+assert.ok(rows,'Gallery catalog unavailable');
+assert.equal(catalog.components.length,rows.length);
+assert.equal(manifest.private,true,'Illustrated umbrella must remain private');
+assert.equal(Object.keys(manifest.dependencies||{}).length,0,'No runtime dependencies');
+const slugs=new Set(),images=new Set([hash('art/palace-cover.webp')]);
+for(const [i,c] of catalog.components.entries()){
+  assert.match(c.slug,/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+  assert.ok(!slugs.has(c.slug),'Duplicate component: '+c.slug);slugs.add(c.slug);
+  assert.deepEqual(rows[i],[c.slug,c.title,c.kicker,c.description,c.art.split('/').pop(),c.category],'Gallery/catalog mismatch');
+  assert.ok(manifest.files.includes(c.slug),'Umbrella package missing component '+c.slug);
+  const p=JSON.parse(read(c.slug+'/package.json'));
+  assert.equal(p.name,c.package);assert.equal(p.version,c.version);assert.equal(p.private,true,'Illustrated source must not publish');
+  assert.equal(Object.keys(p.dependencies||{}).length,0,'No production dependencies');
+  for(const f of [c.entry,c.style,c.script])assert.ok(p.files.includes(f),'Manifest does not include '+c.slug+'/'+f);
+  assert.ok(p.files.includes('assets')); 
+  const art=hash(c.slug+'/'+c.art);assert.ok(!images.has(art),'Duplicate illustration hash for '+c.slug);images.add(art);
+  const html=read(c.slug+'/'+c.entry);
+  assert.ok(html.includes('src="'+c.art+'"')&&html.includes('src="'+c.script+'"')&&html.includes('href="'+c.style+'"'),'Broken relative source path '+c.slug);
+  const runtime=read(c.slug+'/'+c.script);
+  assert.ok(!/\b(?:fetch|XMLHttpRequest|WebSocket|EventSource|eval)\s*\(/.test(runtime),'Review unexpected network/eval primitive in '+c.slug);
+}
+for(const file of ['README.md','SECURITY.md','CONTRIBUTING.md','LICENSE'])assert.ok(manifest.files.includes(file));
+console.log(slugs.size+' unique private original components, '+images.size+' distinct illustration hashes, catalog, package contracts and runtime boundary checked.');
