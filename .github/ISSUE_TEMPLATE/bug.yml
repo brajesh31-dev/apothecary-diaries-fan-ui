@@ -1,0 +1,31 @@
+name: Component behavior bug
+description: Report a reproducible problem with a real chapter or gallery interaction
+title: "[Bug] "
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter and revision
+      description: Name the affected chapter or gallery and exact revision if known.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction using fictional inputs
+      description: Describe the controls, browser version, viewport width, and exact steps. Do not include private records or exploit payloads.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Expected versus actual behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundary
+    attributes:
+      label: Reporting boundary
+      options:
+        - label: This is not a vulnerability disclosure; security concerns go to the private security policy route.
+          required: true
