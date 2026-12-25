@@ -36,7 +36,9 @@
     "room-inspection",
     "evidence-scale",
     "letter-press",
-    "catalog.json"
+    "catalog.json",
+    "SECURITY.md",
+    "CONTRIBUTING.md"
   ],
   "repository": {
     "type": "git",
