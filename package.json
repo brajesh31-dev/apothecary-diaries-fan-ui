@@ -35,7 +35,8 @@
     "jade-beads",
     "room-inspection",
     "evidence-scale",
-    "letter-press"
+    "letter-press",
+    "catalog.json"
   ],
   "repository": {
     "type": "git",
@@ -47,5 +48,6 @@
     "components",
     "palace-mystery",
     "accessibility"
-  ]
+  ],
+  "private": true
 }
