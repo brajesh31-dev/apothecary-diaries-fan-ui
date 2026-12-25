@@ -38,7 +38,10 @@
     "letter-press",
     "catalog.json",
     "SECURITY.md",
-    "CONTRIBUTING.md"
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "NOTICE.md",
+    "docs"
   ],
   "repository": {
     "type": "git",
