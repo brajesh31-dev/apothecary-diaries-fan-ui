@@ -15,5 +15,6 @@
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/apothecary-diaries-fan-ui.git",
     "directory": "scroll-index"
-  }
+  },
+  "private": true
 }
