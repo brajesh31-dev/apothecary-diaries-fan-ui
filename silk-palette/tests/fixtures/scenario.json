@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "component": "silk-palette",
+  "scenario": "Set black A and white B at 50 results #808080; set ratio25 => #404040, swap =>75% B and same blend.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "DIGITAL BLEND"
+    },
+    {
+      "kind": "text",
+      "selector": "#percent",
+      "expected": "50% B"
+    },
+    {
+      "kind": "text",
+      "selector": "#hex",
+      "expected": "#7D6F4A"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#a",
+        "value": "#000000"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#b",
+        "value": "#ffffff"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#808080"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ratio",
+        "value": "25"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#404040"
+        },
+        {
+          "kind": "text",
+          "selector": "#percent",
+          "expected": "25% B"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#404040"
+        },
+        {
+          "kind": "text",
+          "selector": "#percent",
+          "expected": "75% B"
+        },
+        {
+          "kind": "value",
+          "selector": "#ratio",
+          "expected": "75"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ratio",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ratio",
+        "value": "100"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#hex",
+          "expected": "#000000"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
