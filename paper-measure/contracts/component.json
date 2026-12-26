@@ -1,0 +1,96 @@
+{
+  "component": "paper-measure",
+  "baseline": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "package": "@brajesh31-dev/apothecary-paper-measure",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "width": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "50",
+        "max": "300",
+        "value": "180"
+      }
+    },
+    "ratio": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "1",
+          "label": "1:1"
+        },
+        {
+          "value": "0.75",
+          "label": "4:3"
+        },
+        {
+          "value": "0.5",
+          "label": "2:1"
+        }
+      ]
+    },
+    "margin": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "20",
+        "value": "10"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "measure": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 320 270"
+      }
+    },
+    "outer": {
+      "tag": "rect",
+      "attributes": {
+        "fill": "#f9eac8",
+        "stroke": "#7b7255",
+        "stroke-width": "3"
+      }
+    },
+    "inner": {
+      "tag": "rect",
+      "attributes": {
+        "fill": "#a8b89b",
+        "stroke": "#698063",
+        "stroke-dasharray": "5 4",
+        "stroke-width": "2"
+      }
+    },
+    "area": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "margin-label": {
+      "tag": "output",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "paper-measure.js",
+  "illustration": "assets/paper-measure.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
