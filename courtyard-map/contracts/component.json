@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "component": "courtyard-map",
+  "baselineCommit": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "source": {
+    "entry": "index.html",
+    "script": "courtyard-map.js",
+    "style": "courtyard-map.css",
+    "art": "assets/courtyard-map.webp",
+    "sha256": {
+      "index.html": "bae033711ede652ae56886ff75a33d7516db73ac7242c9c9cec5b586500650b7",
+      "courtyard-map.js": "04a11970d9420ba4a647df2290e5b98b83bacfe930a3ce05d57096653a5b2185",
+      "courtyard-map.css": "944553bf1b0a921ecead71cac79b879e96dc64866c43323754881d90195bef0e"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/apothecary-courtyard-map",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.1",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.1 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#from",
+      "domType": "HTMLSelectElement",
+      "event": "change",
+      "behavior": "Choose model start",
+      "markupAttributes": {
+        "id": "from"
+      }
+    },
+    {
+      "selector": "#to",
+      "domType": "HTMLSelectElement",
+      "event": "change",
+      "behavior": "Choose model destination",
+      "markupAttributes": {
+        "id": "to"
+      }
+    },
+    {
+      "selector": "#closed",
+      "domType": "HTMLInputElement",
+      "event": "change",
+      "behavior": "Exclude Garden edges",
+      "markupAttributes": {
+        "id": "closed",
+        "type": "checkbox"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Restore default abstract route",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#map",
+      "domType": "SVGSVGElement",
+      "state": "Original local SVG diagram",
+      "markupAttributes": {
+        "id": "map",
+        "viewbox": "0 0 340 250",
+        "aria-label": "Fictional courtyard routes"
+      }
+    },
+    {
+      "selector": "#edges",
+      "domType": "SVGGElement",
+      "state": "Model edge lines and text",
+      "markupAttributes": {
+        "id": "edges"
+      }
+    },
+    {
+      "selector": "#nodes",
+      "domType": "SVGGElement",
+      "state": "Named circles/text",
+      "markupAttributes": {
+        "id": "nodes"
+      }
+    },
+    {
+      "selector": "#route",
+      "domType": "HTMLParagraphElement",
+      "state": "Node sequence and weighted total or No available route",
+      "markupAttributes": {
+        "id": "route",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "DISTANCE n or DISCONNECTED",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Fixed abstract graph five nodes Gate/Garden/Archive/Hall/Study, undirected positive model weights. Render computes shortest available path by repeatedly selecting remaining minimum-distance node, relaxing eligible incident edges; closed checkbox excludes edges touching Garden. Default Gate to Study via Garden/Hall total6; closed reroutes via Archive total7. Closed Garden as other endpoint is disconnected; same node remains zero-length path because its distance initialized zero (including closed Garden itself). Draw actual SVG edges/text, dashed closed routes, highlighted selected path and named endpoint circles; text path and total or No available route. Reset restores Gate/Study/open. No real map, location, routing service or live conditions.",
+  "boundary": "Abstract invented palace graph only, no real-world route, evasion, actual location, security access or navigation safety."
+}
