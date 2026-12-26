@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "component": "room-inspection",
+  "scenario": "two fictional checks",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/6 CHECKED"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#clear",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#list label:nth-child(1) input"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/6 CHECKED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#list label:nth-child(6) input"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/6 CHECKED"
+        },
+        {
+          "kind": "count",
+          "selector": "#list input:checked",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#all"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6/6 CHECKED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#all",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 CHECKED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#clear",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}
