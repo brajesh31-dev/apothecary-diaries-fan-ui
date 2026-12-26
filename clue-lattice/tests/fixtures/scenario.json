@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "component": "clue-lattice",
+  "scenario": "Click Ribbon Garden twice to confirm, four neighboring exclusions, undo restores one excluded, reset then undo.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 CONFIRMED"
+    },
+    {
+      "kind": "count",
+      "selector": "#matrix button",
+      "expected": 9
+    },
+    {
+      "kind": "count",
+      "selector": "#matrix [data-state=\"0\"]",
+      "expected": 9
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Ribbon Garden: unknown"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#matrix [data-state=\"1\"]",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Ribbon Garden: excluded"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 CONFIRMED"
+        },
+        {
+          "kind": "count",
+          "selector": "#matrix [data-state=\"1\"]",
+          "expected": 4
+        },
+        {
+          "kind": "count",
+          "selector": "#matrix [data-state=\"2\"]",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CONFIRMED"
+        },
+        {
+          "kind": "count",
+          "selector": "#matrix [data-state=\"1\"]",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#matrix [data-state=\"0\"]",
+          "expected": 9
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#matrix [data-state=\"1\"]",
+          "expected": 1
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
