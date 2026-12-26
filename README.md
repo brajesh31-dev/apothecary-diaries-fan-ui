@@ -17,9 +17,11 @@
 - [Accessibility and visual language](#accessibility-and-visual-language)
 - [Verification and maintenance](#verification-and-maintenance)
 - [Security and project boundaries](#security-and-project-boundaries)
+- [Integration and evidence boundaries](#integration-and-evidence-boundaries)
+- [Engineering handbook](#engineering-handbook)
 
 
-25 independent functional palace-mystery UI components, inspired by the series and its historical court mystery atmosphere. The anime was #3 in Anime Trending’s Fall 2026 week 11 chart (December 20, 2026): https://www.animetrending.com/charts/top-anime/2026-12-20. This is an unofficial fan project, not endorsed or affiliated with any anime rights holders. Original fan-inspired art was generated for this project; no official frames, logos, manga scans, or external asset requests. MIT applies to original software, not anime IP or third-party artwork. No medical, substance, poison or real-world harmful advice. All model records are invented.
+25 independent functional palace-mystery UI components, inspired by the series and its historical court mystery atmosphere. This is an unofficial fan project, not endorsed or affiliated with any anime rights holders. Original fan-inspired art was generated for this project; no official frames, logos, manga scans, or external asset requests. MIT applies to original software, not anime IP or third-party artwork. No medical, substance, poison or real-world harmful advice. All model records are invented.
 
 ## Gallery
 https://brajesh31-dev.github.io/apothecary-diaries-fan-ui/
@@ -52,9 +54,9 @@ https://brajesh31-dev.github.io/apothecary-diaries-fan-ui/
 - [Letter Press](letter-press/): Compose a fictional court letter and apply live typography settings, color and spacing; export matching CSS.
 
 ## Run locally
-Use any static server (e.g. `python -m http.server 8000`); open localhost:8000. Each directory has standalone HTML, CSS, JS, WebP, README, code license, and npm manifest. To inspect the local package, use `npm pack .` or pack one component. No npm registry publication.
+Use a loopback-only static server (e.g. `python3 -m http.server 8000 --bind 127.0.0.1`); open localhost:8000. Each directory has standalone HTML, CSS, JS, WebP, README, code license, and npm manifest. The source manifests describe full-source local inspection artifacts, not a registry edition. Avoid packing or submitting a new package during the current deferred staging work. The historical v0.1.0 release and 26 public names remain distinct.
 
-Browser tests use Playwright Chromium at 930, 390, and 320 pixels; npm archive tests install offline into independent temporary directories. GitHub Pages deploys the tested files only.
+Browser tests use Playwright Chromium at 930, 390, and 320 pixels; npm archive tests install offline into independent temporary directories. The existing Pages workflow verifies source artifacts before deployment; verify any new run independently.
 
 ## Local installation and safe distribution
 
@@ -66,25 +68,27 @@ cd apothecary-diaries-fan-ui
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open http://127.0.0.1:8080/ and use the chapter search, category buttons, embedded demo and standalone links. If working from a source archive, keep the relative folder tree intact. An independently installable local npm archive can be created with `npm pack . --offline --ignore-scripts` and installed without network dependencies. Source manifests are intentionally private because they contain original fan-inspired images; this prevents accidental registry publication, while permitting local pack and install. Public registry publication is reserved for the separate verified code-only edition using geometric neutral art. The source gallery remains public and all rightsholder references remain unofficial.
+Open http://127.0.0.1:8080/ and use the chapter search, category buttons, embedded demo and standalone links. If working from a source archive, keep the relative folder tree intact. An independently installable local npm archive can be created with `npm pack . --offline --ignore-scripts` and installed without network dependencies. Source manifests are intentionally private because they contain original fan-inspired images; this prevents accidental registry publication, while permitting local pack and install. The historical v0.1.0 public edition used neutral geometric SVGs and HTML. The deferred v0.1.1 proposal instead includes audited original JavaScript/CSS only, necessary code-focused docs/license/metadata (type-only declarations remain in source), no HTML, source artwork, neutral artwork or generated SVG replacements. Offline preparation is verified; no registry submission is performed. The source gallery remains unchanged.
 
-### Public code-only edition v0.1.0
+### Historical public release v0.1.0 (neutral-art/HTML edition)
 
-The [verified public release](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/releases/tag/v0.1.0) contains 26 code-only `.tgz` archives, SHA256SUMS and package manifest. Each of the 25 independently usable components and the umbrella package was published to GitHub Packages, with exact artifact integrity verified by the [registry publishing workflow](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/actions/runs/51746242368) and public visibility independently confirmed. Install the [public umbrella](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-diaries-fan-ui) using your authorized registry session:
+The [verified public release](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/releases/tag/v0.1.0) contains 26 code-only `.tgz` archives, SHA256SUMS and package manifest. Each of the 25 independently usable components and the umbrella package was published to GitHub Packages, with exact artifact integrity verified by the [registry publishing workflow](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/actions/runs/51746242368) and public visibility independently confirmed. The [historical umbrella package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-diaries-fan-ui) is identified by @brajesh31-dev/apothecary-diaries-fan-ui@0.1.0. The link records the existing historical package identity, not a request to authenticate, poll or submit to a registry now.
 
-```sh
-npm install @brajesh31-dev/apothecary-diaries-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
+Historical source and neutral edition were tested for equivalent interactions using the prior artifact layout. The historical explicit release tarballs and checksums are immutable; GitHub automatic source archives contain illustrated source and are not software-only packages. This does not establish the narrower v0.1.1 candidate readiness or permission to prepare packages now.
 
-The source and the neutral edition contain equivalent tested interactions; only the latter's neutral geometric art belongs in the code-only packages. To install without a registry, download an explicit neutral tarball from the release and compare SHA256SUMS. Do not use the automatically generated repository source archives if you need the code-only distribution. The published v0.1.0 release is immutable; later main-branch documentation may contain more detailed guidance.
+### Audited v0.1.1 original-code-only edition (local preparation)
+
+The proposed format deliberately excludes component HTML, gallery files, original illustrations, replacement artwork and generated SVG placeholders. The eligible original JavaScript/CSS paths, code-focused documentation/license, audited type-only declarations and necessary metadata must be validated from the exact source baseline. SVG geometry created by an approved original runtime during ordinary local interaction is distinct from a bundled SVG asset; neither generated example output nor standalone artwork belongs in the artifact. All 25 native controls remain in the illustrated source gallery regardless of candidate eligibility. A candidate package is not a complete illustrated app and the old neutral-edition verification cannot be used as evidence of its readiness.
+
+The future builder recognizes three offline preparation scopes; these are local archive variants, not registry publication. Actual npm staging and submission, registry polling and new release operations are deferred. No new version is marked published or ready for installation in this documentation. Read [package boundaries](docs/PACKAGES.md), [consumer integration](docs/INSTALLATION.md) and [release policy](docs/RELEASE.md).
 
 ## Discoverability and verified deployment
 
-The [live gallery](https://brajesh31-dev.github.io/apothecary-diaries-fan-ui/) exposes a canonical URL and accurate Open Graph/Twitter sharing metadata referencing its existing original cover. The Pages artifact has a [catalog-generated sitemap](https://brajesh31-dev.github.io/apothecary-diaries-fan-ui/sitemap.xml) with 26 valid entries (root plus every chapter). Actual [source, package, neutral browser and built artifact CI](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/actions/runs/51745760962) passed, as did [locked security audit](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/actions/runs/51745760936). This verifies a deployment, not search indexing or ranking.
+The [live gallery](https://brajesh31-dev.github.io/apothecary-diaries-fan-ui/) exposes a canonical URL and accurate Open Graph/Twitter sharing metadata referencing its existing original cover. The Pages artifact has a [catalog-generated sitemap](https://brajesh31-dev.github.io/apothecary-diaries-fan-ui/sitemap.xml) with 26 valid entries (root plus every chapter). Actual [source, package, neutral browser and built artifact CI](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/actions/runs/51745760962) passed, as did [locked security audit](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/actions/runs/51745760936). These are historical source/neutral-gallery verification references for that revision, not fresh evidence of a new deployment or of v0.1.1. They do not establish search indexing or ranking.
 
 ## Architecture and instance isolation
 
-Each component's HTML declares native form controls and named output regions, its companion CSS owns the visual layout, and its JavaScript closure owns page-local state. The gallery embeds a component in a same-origin iframe, updates its title and standalone address, and resizes the preview to the component document. Use independent iframes for separate instances: these current source modules are standalone documents, not yet custom-element APIs. Avoid inserting their scripts into one shared DOM because selector IDs belong to each document. The new JSON catalog documents exact slugs, entries, asset references and package names verified against the source manifests. It allows tools to query the actual collection without scraping descriptive prose.
+Each component's HTML declares native form controls and named output regions, its companion CSS owns the visual layout, and its JavaScript closure owns page-local state. The gallery embeds a component in a same-origin iframe, updates its title and standalone address, and resizes the preview to the component document. Use independent iframes for separate instances: these current source modules are standalone documents, not yet custom-element APIs. Avoid inserting their scripts into one shared DOM because selector IDs belong to each document. The existing JSON catalog documents exact slugs, entries, asset references and package names verified against the source manifests. It allows tools to query the actual collection without scraping descriptive prose.
 
 ## Worked component recipes
 
@@ -100,20 +104,16 @@ Each component's HTML declares native form controls and named output regions, it
 
 [Standalone source](evidence-desk/) · [Local guide](evidence-desk/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./evidence-desk --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-evidence-desk-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-evidence-desk@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-evidence-desk@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-evidence-desk) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-evidence-desk) · No illustrated source package may be published.
 
 ### Witness Timeline
 
@@ -127,20 +127,16 @@ npm install @brajesh31-dev/apothecary-evidence-desk@0.1.0 --registry=https://npm
 
 [Standalone source](witness-timeline/) · [Local guide](witness-timeline/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./witness-timeline --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-witness-timeline-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-witness-timeline@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-witness-timeline@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-witness-timeline) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-witness-timeline) · No illustrated source package may be published.
 
 ### Clue Lattice
 
@@ -154,20 +150,16 @@ npm install @brajesh31-dev/apothecary-witness-timeline@0.1.0 --registry=https://
 
 [Standalone source](clue-lattice/) · [Local guide](clue-lattice/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./clue-lattice --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-clue-lattice-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-clue-lattice@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-clue-lattice@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-clue-lattice) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-clue-lattice) · No illustrated source package may be published.
 
 ### Court Seals
 
@@ -181,20 +173,16 @@ npm install @brajesh31-dev/apothecary-clue-lattice@0.1.0 --registry=https://npm.
 
 [Standalone source](court-seals/) · [Local guide](court-seals/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./court-seals --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-court-seals-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-court-seals@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-court-seals@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-court-seals) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-court-seals) · No illustrated source package may be published.
 
 ### Silk Palette
 
@@ -208,20 +196,16 @@ npm install @brajesh31-dev/apothecary-court-seals@0.1.0 --registry=https://npm.p
 
 [Standalone source](silk-palette/) · [Local guide](silk-palette/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./silk-palette --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-silk-palette-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-silk-palette@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-silk-palette@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-silk-palette) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-silk-palette) · No illustrated source package may be published.
 
 ### Courtyard Map
 
@@ -235,20 +219,16 @@ npm install @brajesh31-dev/apothecary-silk-palette@0.1.0 --registry=https://npm.
 
 [Standalone source](courtyard-map/) · [Local guide](courtyard-map/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./courtyard-map --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-courtyard-map-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-courtyard-map@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-courtyard-map@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-courtyard-map) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-courtyard-map) · No illustrated source package may be published.
 
 ### Gift Ledger
 
@@ -262,20 +242,16 @@ npm install @brajesh31-dev/apothecary-courtyard-map@0.1.0 --registry=https://npm
 
 [Standalone source](gift-ledger/) · [Local guide](gift-ledger/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./gift-ledger --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-gift-ledger-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-gift-ledger@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-gift-ledger@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-gift-ledger) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-gift-ledger) · No illustrated source package may be published.
 
 ### Lantern Hours
 
@@ -289,20 +265,16 @@ npm install @brajesh31-dev/apothecary-gift-ledger@0.1.0 --registry=https://npm.p
 
 [Standalone source](lantern-hours/) · [Local guide](lantern-hours/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./lantern-hours --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-lantern-hours-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-lantern-hours@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-lantern-hours@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-lantern-hours) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-lantern-hours) · No illustrated source package may be published.
 
 ### Message Fold
 
@@ -316,20 +288,16 @@ npm install @brajesh31-dev/apothecary-lantern-hours@0.1.0 --registry=https://npm
 
 [Standalone source](message-fold/) · [Local guide](message-fold/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./message-fold --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-message-fold-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-message-fold@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-message-fold@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-message-fold) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-message-fold) · No illustrated source package may be published.
 
 ### Scroll Index
 
@@ -343,20 +311,16 @@ npm install @brajesh31-dev/apothecary-message-fold@0.1.0 --registry=https://npm.
 
 [Standalone source](scroll-index/) · [Local guide](scroll-index/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./scroll-index --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-scroll-index-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-scroll-index@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-scroll-index@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-scroll-index) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-scroll-index) · No illustrated source package may be published.
 
 ### Garden Tiles
 
@@ -370,20 +334,16 @@ npm install @brajesh31-dev/apothecary-scroll-index@0.1.0 --registry=https://npm.
 
 [Standalone source](garden-tiles/) · [Local guide](garden-tiles/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./garden-tiles --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-garden-tiles-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-garden-tiles@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-garden-tiles@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-garden-tiles) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-garden-tiles) · No illustrated source package may be published.
 
 ### Moon Window
 
@@ -397,20 +357,16 @@ npm install @brajesh31-dev/apothecary-garden-tiles@0.1.0 --registry=https://npm.
 
 [Standalone source](moon-window/) · [Local guide](moon-window/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./moon-window --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-moon-window-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-moon-window@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-moon-window@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-moon-window) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-moon-window) · No illustrated source package may be published.
 
 ### Tea Tray
 
@@ -424,20 +380,16 @@ npm install @brajesh31-dev/apothecary-moon-window@0.1.0 --registry=https://npm.p
 
 [Standalone source](tea-tray/) · [Local guide](tea-tray/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./tea-tray --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-tea-tray-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-tea-tray@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-tea-tray@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-tea-tray) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-tea-tray) · No illustrated source package may be published.
 
 ### Chamber Roster
 
@@ -451,20 +403,16 @@ npm install @brajesh31-dev/apothecary-tea-tray@0.1.0 --registry=https://npm.pkg.
 
 [Standalone source](chamber-roster/) · [Local guide](chamber-roster/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./chamber-roster --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-chamber-roster-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-chamber-roster@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-chamber-roster@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-chamber-roster) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-chamber-roster) · No illustrated source package may be published.
 
 ### Paper Measure
 
@@ -478,20 +426,16 @@ npm install @brajesh31-dev/apothecary-chamber-roster@0.1.0 --registry=https://np
 
 [Standalone source](paper-measure/) · [Local guide](paper-measure/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./paper-measure --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-paper-measure-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-paper-measure@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-paper-measure@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-paper-measure) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-paper-measure) · No illustrated source package may be published.
 
 ### Festival Banner
 
@@ -505,20 +449,16 @@ npm install @brajesh31-dev/apothecary-paper-measure@0.1.0 --registry=https://npm
 
 [Standalone source](festival-banner/) · [Local guide](festival-banner/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./festival-banner --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-festival-banner-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-festival-banner@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-festival-banner@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-festival-banner) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-festival-banner) · No illustrated source package may be published.
 
 ### Ink Comparison
 
@@ -532,20 +472,16 @@ npm install @brajesh31-dev/apothecary-festival-banner@0.1.0 --registry=https://n
 
 [Standalone source](ink-comparison/) · [Local guide](ink-comparison/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./ink-comparison --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-ink-comparison-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-ink-comparison@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-ink-comparison@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-ink-comparison) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-ink-comparison) · No illustrated source package may be published.
 
 ### Lantern Queue
 
@@ -559,20 +495,16 @@ npm install @brajesh31-dev/apothecary-ink-comparison@0.1.0 --registry=https://np
 
 [Standalone source](lantern-queue/) · [Local guide](lantern-queue/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./lantern-queue --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-lantern-queue-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-lantern-queue@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-lantern-queue@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-lantern-queue) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-lantern-queue) · No illustrated source package may be published.
 
 ### Courtyard Appointments
 
@@ -586,20 +518,16 @@ npm install @brajesh31-dev/apothecary-lantern-queue@0.1.0 --registry=https://npm
 
 [Standalone source](courtyard-appointments/) · [Local guide](courtyard-appointments/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./courtyard-appointments --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-courtyard-appointments-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-courtyard-appointments@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-courtyard-appointments@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-courtyard-appointments) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-courtyard-appointments) · No illustrated source package may be published.
 
 ### Case Notes
 
@@ -613,20 +541,16 @@ npm install @brajesh31-dev/apothecary-courtyard-appointments@0.1.0 --registry=ht
 
 [Standalone source](case-notes/) · [Local guide](case-notes/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./case-notes --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-case-notes-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-case-notes@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-case-notes@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-case-notes) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-case-notes) · No illustrated source package may be published.
 
 ### Scroll Bookmark
 
@@ -640,20 +564,16 @@ npm install @brajesh31-dev/apothecary-case-notes@0.1.0 --registry=https://npm.pk
 
 [Standalone source](scroll-bookmark/) · [Local guide](scroll-bookmark/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./scroll-bookmark --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-scroll-bookmark-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-scroll-bookmark@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-scroll-bookmark@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-scroll-bookmark) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-scroll-bookmark) · No illustrated source package may be published.
 
 ### Jade Beads
 
@@ -667,20 +587,16 @@ npm install @brajesh31-dev/apothecary-scroll-bookmark@0.1.0 --registry=https://n
 
 [Standalone source](jade-beads/) · [Local guide](jade-beads/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./jade-beads --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-jade-beads-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-jade-beads@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-jade-beads@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-jade-beads) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-jade-beads) · No illustrated source package may be published.
 
 ### Room Inspection
 
@@ -694,20 +610,16 @@ npm install @brajesh31-dev/apothecary-jade-beads@0.1.0 --registry=https://npm.pk
 
 [Standalone source](room-inspection/) · [Local guide](room-inspection/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./room-inspection --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-room-inspection-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-room-inspection@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-room-inspection@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-room-inspection) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-room-inspection) · No illustrated source package may be published.
 
 ### Evidence Scale
 
@@ -721,20 +633,16 @@ npm install @brajesh31-dev/apothecary-room-inspection@0.1.0 --registry=https://n
 
 [Standalone source](evidence-scale/) · [Local guide](evidence-scale/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./evidence-scale --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-evidence-scale-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-evidence-scale@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-evidence-scale@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-evidence-scale) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-evidence-scale) · No illustrated source package may be published.
 
 ### Letter Press
 
@@ -748,20 +656,16 @@ npm install @brajesh31-dev/apothecary-evidence-scale@0.1.0 --registry=https://np
 
 [Standalone source](letter-press/) · [Local guide](letter-press/README.md)
 
-Local package archive and install (run from the repository root):
+Legacy full-source offline inspection commands (historical; include artwork, not a proposed v0.1.1 run):
 
 ```sh
 npm pack ./letter-press --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-apothecary-letter-press-0.1.0.tgz --ignore-scripts
 ```
 
-The independently verified public code-only package installs from GitHub Packages:
+Historical v0.1.0 neutral-edition identity: `@brajesh31-dev/apothecary-letter-press@0.1.0`. This records the existing package, not a command to authenticate, install or publish the deferred candidate.
 
-```sh
-npm install @brajesh31-dev/apothecary-letter-press@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-[Published package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-letter-press) · No illustrated source package may be published.
+[Historical v0.1.0 package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-letter-press) · No illustrated source package may be published.
 
 ## Accessibility and visual language
 
@@ -781,6 +685,48 @@ The component suite tests three widths, actual DOM events, computed geometry, fo
 
 ## Security and project boundaries
 
-The source is an unofficial decorative and educational project. All example records are fictional and page-local. Do not enter real names, credentials, private correspondence, evidence or personal health information. Download actions create local files only when invoked, and do not send records to third parties. Toy ciphers are not security tools, and mathematical models do not constitute medical, legal, investigative, safety or real-world operational advice. Do not use this collection to model actual harmful substances or dangerous activity. Report vulnerabilities privately to the maintainer, with a source revision, reproduction in fictional inputs, browser and impact; do not publish exploit details or secrets. Keep the original software MIT license and rightsholder exclusions intact. The illustrated source gallery's search metadata may describe the fan project accurately, but registry packages must omit fan-inspired raster art and live-gallery-only social metadata.
+The source is an unofficial decorative and educational project. All example records are fictional and page-local. Do not enter real names, credentials, private correspondence, evidence or personal health information. Download actions create local files only when invoked, and do not send records to third parties. Toy ciphers are not security tools, and mathematical models do not constitute medical, legal, investigative, safety or real-world operational advice. Do not use this collection to model actual harmful substances or dangerous activity. Report vulnerabilities privately to the maintainer, with a source revision, reproduction in fictional inputs, browser and impact; do not publish exploit details or secrets. Keep the original software MIT license and rightsholder exclusions intact. The illustrated source gallery's search metadata may describe the fan project accurately, but proposed v0.1.1 packages must omit all source HTML, artwork, generated SVG replacements, gallery-only metadata and unauthorized content.
 
 Read the [design notes](DESIGN.md), [security policy](SECURITY.md) and [contribution guide](CONTRIBUTING.md). Search discovery is not a promise of indexing or ranking. Release availability and package visibility are independently verified, never inferred from the source manifest or CI test status.
+
+
+## Integration and evidence boundaries
+
+The visual source is a fictional court-themed anthology, not a diagnosis or treatment tool. Palace props, quantities, clue relationships, map routes, timing, decorative weights and pigment values exist only in invented local models. Keep them independent of medical decisions, substance preparation, harmful procedures, real evidence handling and confidential records. Ink Contrast calculates a color contrast number for text; it does not establish accessibility compliance. Courtyard Map applies a model graph and shortest-route logic to invented locations, not guidance for navigating a real site. Evidence Scale compares decorative model blocks only; it is not an instrument for measuring real materials.
+
+The chapter script is an immediately invoked document-level script with no exported JavaScript factory or custom element runtime, no CustomEvent detail interface in the baseline. The types planned for source-side documentation describe native inputs, DOM outputs and real fixture observations; do not create a false runtime API. A consumer must provide compatible native markup, load the script after required IDs exist, and avoid duplicating document IDs. One source iframe per instance is the existing reliable model.
+
+```mermaid
+flowchart LR
+  A[Searchable gallery] --> B[Local chapter iframe]
+  A --> C[Standalone document]
+  B --> D[Native input and button handlers]
+  C --> D
+  D --> E[Local model or calculation]
+  E --> F[Text, CSS and SVG feedback]
+  E --> G[Authored local download]
+  H[Original gallery art] --> B
+```
+
+The gallery's same-origin artwork is an existing source visual, not a prerequisite for every local model's logic and not part of candidate code archives. In future authorized package tests, separately authorized source HTML/art may serve as fixtures but the loaded runtime must be the installed JS/CSS from the exact package path; a source-runtime fallback must fail the provenance test. Compare actual response bytes and authored model state. Verify artifact contents, license boundary, version and actual tests before making any availability claim. For a source-only fixture, run the chapter's real native actions without implying a package test was executed.
+
+## Engineering handbook
+
+| Guide | Purpose |
+|---|---|
+| [Architecture](docs/ARCHITECTURE.md) | Standalone DOM lifecycle, model categories, gallery and file boundary |
+| [Accessibility](docs/ACCESSIBILITY.md) | Native keyboard, focus, reduced motion, responsive and status review |
+| [Installation](docs/INSTALLATION.md) | Authorized source setup and compatible host markup, no registry dependency |
+| [Package editions](docs/PACKAGES.md) | Historical neutral-art v0.1.0 versus deferred original-code-only v0.1.1 |
+| [Testing](docs/TESTING.md) | Existing source test suite and separate candidate provenance gate |
+| [Release](docs/RELEASE.md) | Preserve historical tags/archives, separate exact candidate evidence |
+| [Security](SECURITY.md) and [Privacy](PRIVACY.md) | Private reporting, fictional input and local-file boundaries |
+| [Support](SUPPORT.md) and [Contribution](CONTRIBUTING.md) | Reproducible issues, real controls, no manufactured changes |
+| [Notice](NOTICE.md) and [Code of conduct](CODE_OF_CONDUCT.md) | Original-code scope and responsible participation |
+
+Existing artwork and all 25 controls remain intact. Nothing in this handbook authorizes a public npm submission, registry login, source-art redistribution or a new release.
+
+
+## Original-code archive preparation
+
+All 25 independent original JS/CSS runtimes passed the exact source audit, without separate artwork, audio, medical content or protected franchise data in the new package payloads. Across three scope variants, 78 deterministic code-only archives (including umbrella) passed offline installations, 300 installed original JS/CSS byte comparisons and 528 export resolutions. The [distribution roster](tools/source-audit.json) and [package procedure](docs/PACKAGES.md) distinguish this local preparation from any new registry publication. Public npm staging remains deferred, and the original gallery and earlier v0.1.0 release are preserved.
