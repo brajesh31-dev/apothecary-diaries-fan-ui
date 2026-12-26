@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-tiles",
+  "baselineCommit": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "source": {
+    "entry": "index.html",
+    "script": "garden-tiles.js",
+    "style": "garden-tiles.css",
+    "art": "assets/garden-tiles.webp",
+    "sha256": {
+      "index.html": "3e02e44b7f3a2a4df87df623751257b55d2e01f5005a04c1ddaf9a9868f77760",
+      "garden-tiles.js": "400367653ac6ae453f3f416f6063651cb2a937a030344f98e6bd97d451553eac",
+      "garden-tiles.css": "d806c60f39c2d02c2411e88290656be428146cd61ab94441d9de8009ddca7e86"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/apothecary-garden-tiles",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.1",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.1 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#tiles",
+      "domType": "HTMLDivElement",
+      "event": "generated button click",
+      "behavior": "Paint one tile and reflected partner when enabled",
+      "markupAttributes": {
+        "class": "mosaic",
+        "id": "tiles"
+      }
+    },
+    {
+      "selector": "#color",
+      "domType": "HTMLSelectElement",
+      "event": "read on tile click",
+      "behavior": "1/2/3/0",
+      "markupAttributes": {
+        "id": "color"
+      }
+    },
+    {
+      "selector": "#mirror",
+      "domType": "HTMLInputElement",
+      "event": "read on tile click",
+      "behavior": "Mirror future edits",
+      "markupAttributes": {
+        "id": "mirror",
+        "type": "checkbox",
+        "checked": null
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Restore entire board snapshot",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Snapshot then zero all",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tiles",
+      "domType": "HTMLDivElement",
+      "state": "24 named native buttons with data-color",
+      "markupAttributes": {
+        "class": "mosaic",
+        "id": "tiles"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n PAINTED",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Tile changed",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "24 cells arranged 4 rows ×6, all zero cream. Color select1 jade,2 vermilion,3 gold,0 cream. Every tile click snapshots entire board; sets selected color and, if mirror checked (default), assigns matching horizontally reflected index within same row floor(i/6)*6+5-i%6. Mirror changes future tile edits, not existing state. Count nonzero only, cream is unpainted. Undo restores full board incl mirrored edit and disables at empty stack; Clear snapshots then zeros, undoable. Color/mirror preferences not included in snapshots. No real pattern export.",
+  "boundary": "Fictional decorative mosaic geometry only; no real tile installation, building specification, protected art, materials or substances."
+}
