@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "component": "lantern-hours",
+  "baselineCommit": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "source": {
+    "entry": "index.html",
+    "script": "lantern-hours.js",
+    "style": "lantern-hours.css",
+    "art": "assets/lantern-hours.webp",
+    "sha256": {
+      "index.html": "153ea5f2561a3af2cfec449f8f03c1850f4784a1060a3bafdd82d7e8a863151f",
+      "lantern-hours.js": "9a0593de6a58bdbc652b7c937509433cbe2932a03f931ea0e309609d28c8a475",
+      "lantern-hours.css": "cfec857f0a1fcaf59867a07d706e3da8872d74036370c8a1be5bca60c5ceea9d"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/apothecary-lantern-hours",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.1",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.1 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#time",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Native time default23:30",
+      "markupAttributes": {
+        "id": "time",
+        "type": "time",
+        "value": "23:30"
+      }
+    },
+    {
+      "selector": "#shift",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "-180..180 step15 default60",
+      "markupAttributes": {
+        "id": "shift",
+        "type": "range",
+        "min": "-180",
+        "max": "180",
+        "step": "15",
+        "value": "60"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Restore sample time/shift",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#ticks",
+      "domType": "SVGGElement",
+      "state": "12 static marks",
+      "markupAttributes": {
+        "id": "ticks"
+      }
+    },
+    {
+      "selector": "#hour",
+      "domType": "SVGLineElement",
+      "state": "SVG hour rotation",
+      "markupAttributes": {
+        "id": "hour",
+        "x1": "130",
+        "y1": "130",
+        "x2": "130",
+        "y2": "76",
+        "stroke": "#774735",
+        "stroke-width": "10",
+        "stroke-linecap": "round"
+      }
+    },
+    {
+      "selector": "#minute-hand",
+      "domType": "SVGLineElement",
+      "state": "SVG minute rotation",
+      "markupAttributes": {
+        "id": "minute-hand",
+        "x1": "130",
+        "y1": "130",
+        "x2": "130",
+        "y2": "45",
+        "stroke": "#50735a",
+        "stroke-width": "6",
+        "stroke-linecap": "round"
+      }
+    },
+    {
+      "selector": "#readout",
+      "domType": "HTMLDivElement",
+      "state": "HH:MM and day wrapping",
+      "markupAttributes": {
+        "id": "readout",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#offset",
+      "domType": "HTMLOutputElement",
+      "state": "Signed shift min",
+      "markupAttributes": {
+        "id": "offset"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "LOCAL CLOCK",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Missing time notice",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Native time default23:30 and shift range -180..180 step15 default60. Convert hour/minute to integer minutes, add shift, use floor(n/1440) and normalized modulo to select 24-hour readout with previous/same/next day. Draw hour transform h%12*30+m*.5, minute transform m*6; tick lines initially created once. Offset displays explicit plus for nonnegative. Empty time returns early with status Choose a time and leaves previous geometry/readout. Valid render does not clear prior status. Reset time23:30 shift60. No live elapsed clock or actual timezone conversion.",
+  "boundary": "Fictional time offset arithmetic, not actual clocks, calendars, time-zone conversion, scheduling, weather or safety timer."
+}
