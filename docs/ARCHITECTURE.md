@@ -35,6 +35,6 @@ The existing source gallery loads its own local artwork and documents. A separat
 
 ## Source and archive layers
 
-Source gallery contains all 25 interactive chapters and 26 images. The historical v0.1.0 release used neutral art and HTML. The proposed v0.1.1 original-code-only candidate is architecturally different: reviewed JS/CSS and approved code docs/licensing/metadata, no markup, art or replacements. Existing source fixtures can support isolated tests of installed code without becoming archive contents. Use exact installed-runtime response bytes and actual UI events as evidence, not source fallback or screenshot-only validation.
+Source gallery contains all 25 interactive chapters and 26 images. The historical v0.1.0 release used neutral art and HTML. The verified v0.1.1 original-code-only edition is architecturally different: reviewed JS/CSS and approved code docs/licensing/metadata, no markup, art or replacements. Existing source fixtures can support isolated tests of installed code without becoming archive contents. Use exact installed-runtime response bytes and actual UI events as evidence, not source fallback or screenshot-only validation.
 
 See [package editions](PACKAGES.md), [accessibility](ACCESSIBILITY.md) and [testing](TESTING.md).
