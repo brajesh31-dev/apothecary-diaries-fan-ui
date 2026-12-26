@@ -24,13 +24,13 @@ npm pack ./moon-window --offline --ignore-scripts
 
 Run from full repository root for the illustrated local source archive, including existing HTML/art. It is not the new v0.1.1 code-only artifact. Install the actual authorized tarball in a fresh local directory offline, with lifecycle scripts disabled.
 
-The existing v0.1.0 release and historical neutral-source package are unchanged. The separate planned v0.1.1 preview is eligible exact original JS/CSS, with package metadata and original-software notices, no HTML, artwork, neutral replacement scene, source fixtures or applications. Types here are source-side developer declarations, not runtime APIs or guaranteed shipped files. Compatible authorized native markup is required. After actual verified GitHub Packages availability and authentication only:
+The existing v0.1.0 release and historical neutral-source package are unchanged. The verified separate v0.1.1 preview is eligible exact original JS/CSS, with package metadata and original-software notices, no HTML, artwork, neutral replacement scene, source fixtures or applications. Types here are source-side developer declarations, not runtime APIs or guaranteed shipped files. Compatible authorized native markup is required. The public GitHub Packages v0.1.1 version is verified; use normal package authentication:
 
 ```sh
 npm install @brajesh31-dev/apothecary-moon-window@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-This is a conditional coordinate, not a claim of current publication. Public npm submission is deferred.
+This version is verified in GitHub Packages; public npm submission is deferred.
 
 ## Boundaries and accessibility
 
@@ -39,3 +39,5 @@ Fictional trigonometric visual model, not actual Moon phases, sky/time predictio
 Native slider labelled, named presets and text fraction/phase independent of artwork. Verify keyboard at endpoints, geometry and summary; no live observation or announcement guarantee. Avoid color-only interpretation.
 
 Original illustrated source and license remain intact. MIT applies to original software only, not anime IP or artwork. No affiliation or official materials.
+
+Verified GitHub Packages identity: `@brajesh31-dev/apothecary-moon-window@0.1.1`. See the [distribution inventory](../docs/STAGING-INVENTORY.md) for exact archives and hashes. Public npm staging remains deferred.
