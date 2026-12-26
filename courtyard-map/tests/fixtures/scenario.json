@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "component": "courtyard-map",
+  "scenario": "Default weight6; close Garden ->7; destination Garden -> disconnected; restore.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "DISTANCE 6"
+    },
+    {
+      "kind": "text",
+      "selector": "#route",
+      "expected": "Gate → Garden → Hall → Study · 6 units"
+    },
+    {
+      "kind": "count",
+      "selector": "#nodes circle",
+      "expected": 5
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#closed"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DISTANCE 7"
+        },
+        {
+          "kind": "text",
+          "selector": "#route",
+          "expected": "Gate → Archive → Study · 7 units"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#to",
+        "value": "Garden"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DISCONNECTED"
+        },
+        {
+          "kind": "text",
+          "selector": "#route",
+          "expected": "No available route"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DISTANCE 6"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#to",
+        "value": "Gate"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DISTANCE 0"
+        },
+        {
+          "kind": "text",
+          "selector": "#route",
+          "expected": "Gate · 0 units"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
