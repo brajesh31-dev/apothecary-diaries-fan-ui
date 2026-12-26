@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "component": "paper-measure",
+  "scenario": "ratio proof",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "180 \u00d7 180 MM"
+    },
+    {
+      "kind": "text",
+      "selector": "#area",
+      "expected": "160.0 \u00d7 160.0 mm \u00b7 25600.0 mm\u00b2"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "100"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "100 \u00d7 100 MM"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#ratio",
+        "value": "0.75"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "100 \u00d7 75 MM"
+        },
+        {
+          "kind": "text",
+          "selector": "#area",
+          "expected": "80.0 \u00d7 55.0 mm \u00b7 4400.0 mm\u00b2"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "50"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "50 \u00d7 37.5 MM"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#ratio",
+        "value": "0.5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "50 \u00d7 25 MM"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#margin",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#margin-label",
+          "expected": "12.5 mm"
+        },
+        {
+          "kind": "text",
+          "selector": "#area",
+          "expected": "25.0 \u00d7 0.0 mm \u00b7 0.0 mm\u00b2"
+        }
+      ]
+    }
+  ]
+}
