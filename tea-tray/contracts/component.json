@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "component": "tea-tray",
+  "baselineCommit": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "source": {
+    "entry": "index.html",
+    "script": "tea-tray.js",
+    "style": "tea-tray.css",
+    "art": "assets/tea-tray.webp",
+    "sha256": {
+      "index.html": "57fc606535a89e68f867a9f56e544f7ea4b13cac24fa593e3af79ae10f09f2c4",
+      "tea-tray.js": "db615b4093c067d0a8bf960ca11324ea9bd9b79ef879dfc0152627b7067871c7",
+      "tea-tray.css": "f72cd915457c6157a99e3529ea90f0a74b8019c14397bd0e0c81ffa99256c635"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/apothecary-tea-tray",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.1",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.1 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#token",
+      "domType": "HTMLSelectElement",
+      "event": "read on Slot click",
+      "behavior": "jade/gold/paper/empty",
+      "markupAttributes": {
+        "id": "token"
+      }
+    },
+    {
+      "selector": "#tray",
+      "domType": "HTMLDivElement",
+      "event": "generated button click",
+      "behavior": "Replace selected slot",
+      "markupAttributes": {
+        "class": "tray",
+        "id": "tray"
+      }
+    },
+    {
+      "selector": "#random",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Rotate once clockwise (deterministic)",
+      "markupAttributes": {
+        "id": "random"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Empty all",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tray",
+      "domType": "HTMLDivElement",
+      "state": "8 named buttons and data-item",
+      "markupAttributes": {
+        "class": "tray",
+        "id": "tray"
+      }
+    },
+    {
+      "selector": "#contents",
+      "domType": "HTMLParagraphElement",
+      "state": "Actual Jade/Gold/Paper counts",
+      "markupAttributes": {
+        "id": "contents",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n/8 FILLED",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Slot or rotate notice",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Eight cell array initially jade at1, paper at3, gold at5, remainder empty. Select jade/gold/paper/empty; native slot button replaces one token, redraw sets data-item and aria-label Slot N token name. Fixed contents counts for each token type and total nonempty/8. Rotate button ID random is deterministic tray.unshift(tray.pop()), moves last slot to first and all others forward exactly one position, not random. Clear empties all eight; no undo/export. No real tea handling or serving.",
+  "boundary": "Fictional decorative cup/card tokens only, not food, drinks, substances, handling, cooking, animal or medical guidance."
+}
