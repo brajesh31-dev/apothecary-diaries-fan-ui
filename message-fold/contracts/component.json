@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "component": "message-fold",
+  "baselineCommit": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "source": {
+    "entry": "index.html",
+    "script": "message-fold.js",
+    "style": "message-fold.css",
+    "art": "assets/message-fold.webp",
+    "sha256": {
+      "index.html": "31cad64d401900ea99298457af0bc6785db176bb51bade766603952f0d3e31d6",
+      "message-fold.js": "c7bd094b4348437341c84e1422f5da4d1e6b8bd393fa699233c827a9095d4447",
+      "message-fold.css": "40c1785da94cd2f561a331e495d4c66245304c0734d1ec2874cd6648bdbd6585"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/apothecary-message-fold",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.1",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.1 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#message",
+      "domType": "HTMLTextAreaElement",
+      "event": "input",
+      "behavior": "Textarea maxlength200",
+      "markupAttributes": {
+        "id": "message",
+        "rows": "4",
+        "maxlength": "200"
+      }
+    },
+    {
+      "selector": "#shift",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "0–25 default3",
+      "markupAttributes": {
+        "id": "shift",
+        "type": "range",
+        "min": "0",
+        "max": "25",
+        "value": "3"
+      }
+    },
+    {
+      "selector": "#mode",
+      "domType": "HTMLSelectElement",
+      "event": "change",
+      "behavior": "encode/decode",
+      "markupAttributes": {
+        "id": "mode"
+      }
+    },
+    {
+      "selector": "#use",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Copy output and toggle inverse mode",
+      "markupAttributes": {
+        "id": "use"
+      }
+    },
+    {
+      "selector": "#export",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Local toy text",
+      "markupAttributes": {
+        "id": "export"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#output",
+      "domType": "HTMLParagraphElement",
+      "state": "Literal transformed text",
+      "markupAttributes": {
+        "id": "output",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#shift-label",
+      "domType": "HTMLOutputElement",
+      "state": "Selected shift",
+      "markupAttributes": {
+        "id": "shift-label"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n CHARACTERS",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Inverse action notice",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Toy local Caesar shift on ASCII letters A–Z/a–z only, slider 0–25 default3. Encode shifts forward, decode negative, modulo26 and original upper/lowercase; digits, punctuation, whitespace, and non-ASCII letters unchanged. Summary JS string.length in UTF-16 code units, not grapheme count. Use output as input copies current literal output back, toggles mode, redraws inverse using same shift. Download toy-cipher.txt exact current output text/plain;charset=utf-8, no extra newline, temporary URL revoked. Not encryption/security and no external sharing.",
+  "boundary": "Toy alphabet exercise with original sample strings, not secure encryption, credential handling, protected text or communications."
+}
