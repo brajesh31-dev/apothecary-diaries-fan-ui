@@ -1,53 +1,41 @@
 # Moon Window
 
-![Original unofficial illustrated Moon Window palace scene](assets/moon-window.webp)
+![Original unofficial chapter illustration](assets/moon-window.webp)
 
-Slide a normalized moon-cycle model to calculate illumination and draw its matching visible light geometry.
+Existing independent local Palace Mystery UI model in The Apothecary Diaries unofficial fan collection. Original fictional examples, not real medical, substance, poison or harmful advice.
 
-**Chapter:** Time & math · Lunar geometry. This is one independently usable, locally controlled document from the unofficial Apothecary Diaries Fan UI.
+[Standalone](index.html) · [API](API.md) · [Usage](USAGE.md) · [Accessibility](ACCESSIBILITY.md) · [Testing](TESTING.md) · [Integration](INTEGRATION.md)
 
-## Run this component
+## Actual model and controls
 
-Open [live standalone demo](https://brajesh31-dev.github.io/apothecary-diaries-fan-ui/moon-window/), or serve the source repository using loopback HTTP. The original document's HTML, CSS, JavaScript, and art are in this folder; it requires no production JavaScript dependencies. Keep assets beside the entrypoint.
+Normalized range0..100 default25 converts p slider/100, k=cos(2πp), visible fraction f=(1-k)/2; text (100f).toFixed(1)%, phase label p*100% cycle. At near-full f≥.99999 entire circle path; at tiny f≤.00001 empty path; intermediate SVG arcs use waxing/waning sweep and horizontal radius max(.001,abs(k)*91). Summary p≤.5 WAXING MODEL else WANING MODEL (0/50 included waxing by implementation). Preset native buttons data-pos0,25,50,75 set slider then render. Model p is normalized input, not real lunar calendar or astronomical observation. No time/coordinates/network/export.
 
-## Worked interaction
+## Worked sample
 
-Initial light 50.0%. Choose Full to reveal 100.0% and matching SVG path; New clears the path.
+Default50.0%; Full100.0%, New0.0% empty path, Last quarter50.0% and waning.
 
-## State and integration contract
+The [fixture](tests/fixtures/scenario.json) specifies native interactive actions and expected outputs grounded in existing source; no current browser PASS is asserted by this documentation. Reopening the standalone document restores fresh closure state. No custom element, runtime export or network service.
 
-This is a decorative normalized phase model, not an astronomical prediction. Observable DOM: `#lit, #light, Full and New controls`. This recipe is grounded in the existing real browser assertions, not a proposed future behavior.
-
-The selectors identify real outputs or native controls in this component's standalone document; do not inject its existing script into a shared host DOM. For independent instances, use a separate document or iframe pointed at the installed folder's `index.html` with a meaningful iframe title. A reset or undo must update the visible state and actual model together; refreshing the component creates a new page-local instance. Keyboard users should be able to focus and activate native controls without using the image itself as an input.
-
-## Local illustrated source archive
-
-From the root of the source repository:
+## Local source and code-only preview
 
 ```sh
-npm pack ./moon-window --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-apothecary-moon-window-0.1.0.tgz --ignore-scripts
+npm pack ./moon-window --offline --ignore-scripts
 ```
 
-The illustrated source manifest is intentionally private. The [public neutral code-only package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-moon-window) was independently verified at v0.1.0. With your authorized GitHub Packages session, install the exact code-only version:
+Run from full repository root for the illustrated local source archive, including existing HTML/art. It is not the new v0.1.1 code-only artifact. Install the actual authorized tarball in a fresh local directory offline, with lifecycle scripts disabled.
+
+The existing v0.1.0 release and historical neutral-source package are unchanged. The separate planned v0.1.1 preview is eligible exact original JS/CSS, with package metadata and original-software notices, no HTML, artwork, neutral replacement scene, source fixtures or applications. Types here are source-side developer declarations, not runtime APIs or guaranteed shipped files. Compatible authorized native markup is required. After actual verified GitHub Packages availability and authentication only:
 
 ```sh
-npm install @brajesh31-dev/apothecary-moon-window@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/apothecary-moon-window@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The [code-only release](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/releases/tag/v0.1.0) also provides the neutral tarball and SHA256SUMS. The automatically generated repository source archives contain illustrated source, not the verified code-only release attachments. Never publish the illustrated local archive to a registry. The main-branch guide is maintained separately from the immutable published version.
+This is a conditional coordinate, not a claim of current publication. Public npm submission is deferred.
 
-## QA
+## Boundaries and accessibility
 
-From the source repository root, use the integrity-locked Playwright test runtime and the existing dedicated chapter tests:
+Fictional trigonometric visual model, not actual Moon phases, sky/time prediction, field observation or astronomical instrument.
 
-```sh
-export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
-TEST_ONLY=moon-window node tools/test-components.cjs
-```
+Native slider labelled, named presets and text fraction/phase independent of artwork. Verify keyboard at endpoints, geometry and summary; no live observation or announcement guarantee. Avoid color-only interpretation.
 
-These assertions exercise the real model with fictional inputs at 930, 390, and 320 CSS pixels; the smallest width checks reduced motion. Verify actual image loading and no horizontal overflow. A runtime or download failure is a failure, not a reason to weaken an assertion.
-
-## License and boundaries
-
-Original software MIT; original unofficial fan-inspired illustration and underlying anime property remain excluded. No real-world case records, medical advice or externally synchronized data. [Source catalog](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/catalog.json) · [Design notes](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/DESIGN.md) · [Security policy](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/SECURITY.md) · [Contribution guide](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/CONTRIBUTING.md).
+Original illustrated source and license remain intact. MIT applies to original software only, not anime IP or artwork. No affiliation or official materials.
