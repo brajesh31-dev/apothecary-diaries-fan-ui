@@ -1,0 +1,103 @@
+{
+  "component": "letter-press",
+  "baseline": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "package": "@brajesh31-dev/apothecary-letter-press",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "title": {
+      "tag": "input",
+      "attributes": {
+        "maxlength": "40",
+        "value": "A quiet dispatch"
+      }
+    },
+    "size": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "14",
+        "max": "30",
+        "value": "20"
+      }
+    },
+    "spacing": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "10",
+        "max": "24",
+        "value": "16"
+      }
+    },
+    "font": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Georgia,serif",
+          "label": "Serif"
+        },
+        {
+          "value": "Arial,sans-serif",
+          "label": "Sans-serif"
+        },
+        {
+          "value": "monospace",
+          "label": "Monospace"
+        }
+      ]
+    },
+    "export": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "stationery": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "heading": {
+      "tag": "h2",
+      "attributes": {}
+    },
+    "letter": {
+      "tag": "p",
+      "attributes": {}
+    },
+    "body": {
+      "tag": "textarea",
+      "attributes": {
+        "rows": "3",
+        "maxlength": "250"
+      }
+    },
+    "size-label": {
+      "tag": "output",
+      "attributes": {}
+    },
+    "spacing-label": {
+      "tag": "output",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "letter-press.js",
+  "illustration": "assets/letter-press.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
