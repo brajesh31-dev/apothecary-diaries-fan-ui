@@ -1,0 +1,97 @@
+{
+  "component": "festival-banner",
+  "baseline": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "package": "@brajesh31-dev/apothecary-festival-banner",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "shape": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "diamond",
+          "label": "Diamond"
+        },
+        {
+          "value": "flower",
+          "label": "Flower"
+        },
+        {
+          "value": "circle",
+          "label": "Circle"
+        }
+      ]
+    },
+    "repeat": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "6",
+        "value": "3"
+      }
+    },
+    "ink": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#a84c45"
+      }
+    },
+    "label": {
+      "tag": "input",
+      "attributes": {
+        "value": "PALACE FESTIVAL",
+        "maxlength": "22"
+      }
+    },
+    "export": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "banner": {
+      "tag": "svg",
+      "attributes": {
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewbox": "0 0 340 280"
+      }
+    },
+    "motifs": {
+      "tag": "g",
+      "attributes": {}
+    },
+    "caption": {
+      "tag": "text",
+      "attributes": {
+        "x": "170",
+        "y": "211",
+        "text-anchor": "middle",
+        "font-size": "18",
+        "font-family": "Georgia"
+      }
+    },
+    "repeat-label": {
+      "tag": "output",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "festival-banner.js",
+  "illustration": "assets/festival-banner.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
