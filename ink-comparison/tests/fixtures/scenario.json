@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "component": "ink-comparison",
+  "scenario": "preset and swap",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "CONTRAST MODEL"
+    },
+    {
+      "kind": "value",
+      "selector": "#paper",
+      "expected": "#fff7df"
+    },
+    {
+      "kind": "value",
+      "selector": "#ink",
+      "expected": "#35493b"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#preset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "21.00:1"
+        },
+        {
+          "kind": "text",
+          "selector": "#rating",
+          "expected": "AAA normal text"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "21.00:1"
+        },
+        {
+          "kind": "text",
+          "selector": "#rating",
+          "expected": "AAA normal text"
+        },
+        {
+          "kind": "value",
+          "selector": "#paper",
+          "expected": "#000000"
+        },
+        {
+          "kind": "value",
+          "selector": "#ink",
+          "expected": "#ffffff"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ink",
+        "value": "#000000"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#ratio",
+          "expected": "1.00:1"
+        },
+        {
+          "kind": "text",
+          "selector": "#rating",
+          "expected": "Below AA thresholds"
+        }
+      ]
+    }
+  ]
+}
