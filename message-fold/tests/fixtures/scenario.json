@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "component": "message-fold",
+  "scenario": "Set A! z with shift3 encode => D! c; Use output as input reverses to A! z in decode.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#shift-label",
+      "expected": "3"
+    },
+    {
+      "kind": "value",
+      "selector": "#mode",
+      "expected": "encode"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "13 CHARACTERS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#message",
+        "value": "A! z"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#output",
+          "expected": "D! c"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 CHARACTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#use"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#output",
+          "expected": "A! z"
+        },
+        {
+          "kind": "value",
+          "selector": "#mode",
+          "expected": "decode"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#shift",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#output",
+          "expected": "D! c"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#mode",
+        "value": "encode"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#output",
+          "expected": "D! c"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#message",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CHARACTERS"
+        },
+        {
+          "kind": "text",
+          "selector": "#output",
+          "expected": ""
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
