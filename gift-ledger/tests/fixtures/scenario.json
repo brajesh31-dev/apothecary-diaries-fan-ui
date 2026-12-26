@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "component": "gift-ledger",
+  "scenario": "Add three Silk to fill cap12; undo to11; reset9; undo returns11.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "9/12 SLOTS"
+    },
+    {
+      "kind": "text",
+      "selector": "#balance",
+      "expected": "9 used · 3 free"
+    },
+    {
+      "kind": "count",
+      "selector": "#shelf .crate",
+      "expected": 12
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "+ Silk"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10/12 SLOTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "+ Silk"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11/12 SLOTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "+ Silk"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12/12 SLOTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#balance",
+          "expected": "12 used · 0 free"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#allocations .row:nth-child(2) button:nth-of-type(2)",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11/12 SLOTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9/12 SLOTS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11/12 SLOTS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
