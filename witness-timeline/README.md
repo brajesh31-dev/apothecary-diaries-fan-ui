@@ -1,53 +1,41 @@
 # Witness Timeline
 
-![Original unofficial illustrated Witness Timeline palace scene](assets/witness-timeline.webp)
+![Original unofficial chapter illustration](assets/witness-timeline.webp)
 
-Insert fictional witness events, sort by actual time, and reverse the most recent addition.
+Existing independent local Palace Mystery UI model in The Apothecary Diaries unofficial fan collection. Original fictional examples, not real medical, substance, poison or harmful advice.
 
-**Chapter:** Evidence · Order evidence. This is one independently usable, locally controlled document from the unofficial Apothecary Diaries Fan UI.
+[Standalone](index.html) · [API](API.md) · [Usage](USAGE.md) · [Accessibility](ACCESSIBILITY.md) · [Testing](TESTING.md) · [Integration](INTEGRATION.md)
 
-## Run this component
+## Actual model and controls
 
-Open [live standalone demo](https://brajesh31-dev.github.io/apothecary-diaries-fan-ui/witness-timeline/), or serve the source repository using loopback HTTP. The original document's HTML, CSS, JavaScript, and art are in this folder; it requires no production JavaScript dependencies. Keep assets beside the entrypoint.
+Local list starts with three invented records at minutes450,540,660 and increasing IDs1–3. Insert trims nonempty event name; validates nonblank integer minute0–1439. Accepted insertion appends new monotonic ID and tracks it in insertion stack; rendered sorted by minute then ID, not storage order. Undo removes most recently added ID even if sorted earlier, never initial records; disabled when stack empty. Row data-minute is model minute and clock text HH:MM. Duplicate description/time allowed. No reset, export, editing or actual time log.
 
-## Worked interaction
+## Worked sample
 
-Insert event produces minute sequence 390, 450, 540, 660. Undo addition restores three entries.
+Insert default minute390 then add a generic invented sample at minute540; undo latest then original new insertion.
 
-## State and integration contract
+The [fixture](tests/fixtures/scenario.json) specifies native interactive actions and expected outputs grounded in existing source; no current browser PASS is asserted by this documentation. Reopening the standalone document restores fresh closure state. No custom element, runtime export or network service.
 
-Sort actual numeric time, not chronology of insertion; an undo removes the inserted record without invalidating ordering. Observable DOM: `.event[data-minute]`. This recipe is grounded in the existing real browser assertions, not a proposed future behavior.
-
-The selectors identify real outputs or native controls in this component's standalone document; do not inject its existing script into a shared host DOM. For independent instances, use a separate document or iframe pointed at the installed folder's `index.html` with a meaningful iframe title. A reset or undo must update the visible state and actual model together; refreshing the component creates a new page-local instance. Keyboard users should be able to focus and activate native controls without using the image itself as an input.
-
-## Local illustrated source archive
-
-From the root of the source repository:
+## Local source and code-only preview
 
 ```sh
-npm pack ./witness-timeline --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-apothecary-witness-timeline-0.1.0.tgz --ignore-scripts
+npm pack ./witness-timeline --offline --ignore-scripts
 ```
 
-The illustrated source manifest is intentionally private. The [public neutral code-only package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-witness-timeline) was independently verified at v0.1.0. With your authorized GitHub Packages session, install the exact code-only version:
+Run from full repository root for the illustrated local source archive, including existing HTML/art. It is not the new v0.1.1 code-only artifact. Install the actual authorized tarball in a fresh local directory offline, with lifecycle scripts disabled.
+
+The existing v0.1.0 release and historical neutral-source package are unchanged. The separate planned v0.1.1 preview is eligible exact original JS/CSS, with package metadata and original-software notices, no HTML, artwork, neutral replacement scene, source fixtures or applications. Types here are source-side developer declarations, not runtime APIs or guaranteed shipped files. Compatible authorized native markup is required. After actual verified GitHub Packages availability and authentication only:
 
 ```sh
-npm install @brajesh31-dev/apothecary-witness-timeline@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/apothecary-witness-timeline@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The [code-only release](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/releases/tag/v0.1.0) also provides the neutral tarball and SHA256SUMS. The automatically generated repository source archives contain illustrated source, not the verified code-only release attachments. Never publish the illustrated local archive to a registry. The main-branch guide is maintained separately from the immutable published version.
+This is a conditional coordinate, not a claim of current publication. Public npm submission is deferred.
 
-## QA
+## Boundaries and accessibility
 
-From the source repository root, use the integrity-locked Playwright test runtime and the existing dedicated chapter tests:
+Fictional scene timeline only, not real testimony, case evidence, actual scheduling or medical advice.
 
-```sh
-export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
-TEST_ONLY=witness-timeline node tools/test-components.cjs
-```
+Native labeled description and number, actual ordered list/time and named undo. Check zero, 1439, same minute ordering, visible validation and status. No live sorting semantics guarantee beyond textual list.
 
-These assertions exercise the real model with fictional inputs at 930, 390, and 320 CSS pixels; the smallest width checks reduced motion. Verify actual image loading and no horizontal overflow. A runtime or download failure is a failure, not a reason to weaken an assertion.
-
-## License and boundaries
-
-Original software MIT; original unofficial fan-inspired illustration and underlying anime property remain excluded. No real-world case records, medical advice or externally synchronized data. [Source catalog](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/catalog.json) · [Design notes](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/DESIGN.md) · [Security policy](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/SECURITY.md) · [Contribution guide](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/CONTRIBUTING.md).
+Original illustrated source and license remain intact. MIT applies to original software only, not anime IP or artwork. No affiliation or official materials.
