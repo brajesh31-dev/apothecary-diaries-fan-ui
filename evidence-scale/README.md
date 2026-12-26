@@ -1,53 +1,27 @@
 # Evidence Scale
 
-![Original unofficial illustrated Evidence Scale palace scene](assets/evidence-scale.webp)
+![Original fan-inspired decorative chapter illustration](assets/evidence-scale.webp)
 
-Compare fictional decorative block weights on a responsive balance beam with exact model-unit differences.
+[Usage](USAGE.md) · [Native DOM API](API.md) · [Accessibility](ACCESSIBILITY.md) · [Testing](TESTING.md) · [Integration and distribution](INTEGRATION.md) · [Contract](contracts/component.json) · [Scenario fixtures](tests/fixtures/scenario.json)
 
-**Chapter:** Time & math · Weight comparison. This is one independently usable, locally controlled document from the unofficial Apothecary Diaries Fan UI.
+## Local model
 
-## Run this component
+Two fictional block-count ranges0–6 defaults left3 right2. d=l−r, beam transform rotate(−4d around170 90). Default d1 angle−4°, label Left heavier by1. For left5 right2 d3 gives−12°. Each side recreates n decorative rects in three-wide rows, left base x45 right255; y135−floor(i/3)×14. Counts modeled units not calibrated mass, chemical substances, real evidence, actual scale or medical/harmful content. Equalize copies left to right, not average; Swap switches values and beam angle sign; no export or persistence. Summary constant MODEL UNITS.
 
-Open [live standalone demo](https://brajesh31-dev.github.io/apothecary-diaries-fan-ui/evidence-scale/), or serve the source repository using loopback HTTP. The original document's HTML, CSS, JavaScript, and art are in this folder; it requires no production JavaScript dependencies. Keep assets beside the entrypoint.
+## Worked practice
 
-## Worked interaction
+Set left5/right2 ->Left heavier by3, rotate(-12 170 90). Swap ->Right heavier by3, rotate(12 170 90). Equalize ->Balanced/rotate(0 170 90). Decorative units only.
 
-Initial Left heavier by 1. Swap sides reports Right heavier by 1 and three right blocks; Balance equal resets beam rotate to zero.
+This is an independent, unofficial fan-themed demonstration. Artwork frames the code's local interaction and is not part of any MIT license grant for original software. No official artwork, endorsement, real clinical, medical, substance or harmful advice, real services or scientific prediction is implied. The model is purely fictional local UI.
 
-## State and integration contract
+## Developer integration
 
-Decorative model units and beam visual agree; not a real measuring instrument. Observable DOM: `#difference, #right-blocks, #beam`. This recipe is grounded in the existing real browser assertions, not a proposed future behavior.
+Open the complete [standalone page](index.html) and keep its [stylesheet](evidence-scale.css), [runtime](evidence-scale.js) and original source asset paths. The script runs in its own browser document and its selectors are document-wide; it is not a custom element or importable class. Use iframe isolation for multiple components. Its real inputs and outputs are described in [API](API.md); no synthetic custom event or public constructor is supplied.
 
-The selectors identify real outputs or native controls in this component's standalone document; do not inject its existing script into a shared host DOM. For independent instances, use a separate document or iframe pointed at the installed folder's `index.html` with a meaningful iframe title. A reset or undo must update the visible state and actual model together; refreshing the component creates a new page-local instance. Keyboard users should be able to focus and activate native controls without using the image itself as an input.
+Reserved package identity: `@brajesh31-dev/apothecary-evidence-scale@0.1.0` ([manifest](package.json)). Existing illustrated source and historical v0.1.0 records remain separate; [integration guidance](INTEGRATION.md) distinguishes historical v0.1.0 versus the separate proposed exact JS/CSS-only v0.1.1; no new publication is asserted. Public npm remains deferred. MIT applies to original code only ([license](LICENSE)).
 
-## Local illustrated source archive
+## Verification
 
-From the root of the source repository:
+Check left5/right2 diff3 and beam transform, swap sign, equalize and per-side block count. No physical measurements.
 
-```sh
-npm pack ./evidence-scale --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-apothecary-evidence-scale-0.1.0.tgz --ignore-scripts
-```
-
-The illustrated source manifest is intentionally private. The [public neutral code-only package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-evidence-scale) was independently verified at v0.1.0. With your authorized GitHub Packages session, install the exact code-only version:
-
-```sh
-npm install @brajesh31-dev/apothecary-evidence-scale@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-The [code-only release](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/releases/tag/v0.1.0) also provides the neutral tarball and SHA256SUMS. The automatically generated repository source archives contain illustrated source, not the verified code-only release attachments. Never publish the illustrated local archive to a registry. The main-branch guide is maintained separately from the immutable published version.
-
-## QA
-
-From the source repository root, use the integrity-locked Playwright test runtime and the existing dedicated chapter tests:
-
-```sh
-export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
-TEST_ONLY=evidence-scale node tools/test-components.cjs
-```
-
-These assertions exercise the real model with fictional inputs at 930, 390, and 320 CSS pixels; the smallest width checks reduced motion. Verify actual image loading and no horizontal overflow. A runtime or download failure is a failure, not a reason to weaken an assertion.
-
-## License and boundaries
-
-Original software MIT; original unofficial fan-inspired illustration and underlying anime property remain excluded. No real-world case records, medical advice or externally synchronized data. [Source catalog](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/catalog.json) · [Design notes](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/DESIGN.md) · [Security policy](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/SECURITY.md) · [Contribution guide](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/CONTRIBUTING.md).
+The documentation audit verified JavaScript syntax without executing it, relative links and the source-derived fixture schema. The scenario data are proposed native interaction checks, not a report that a browser ran them. No new source, artwork, music/audio, export file or public artifact was produced.
