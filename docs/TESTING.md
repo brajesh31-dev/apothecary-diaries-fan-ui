@@ -1,11 +1,8 @@
 # Browser, artifact and package verification
 
-The collection uses native browser controls and independent page state. Its existing source tests cover real operations rather than screenshot-only assertions. The development-only browser runtime is pinned and integrity-locked; install it from the root without lifecycle scripts:
+The collection uses native browser controls and independent page state. Its existing source tests cover real operations rather than screenshot-only assertions. The development-only browser runtime is pinned and integrity-locked. Use an already available compatible browser/test runtime; if unavailable, report the blocker. Existing baseline source checks:
 
 ```sh
-npm ci --prefix tools/test-runtime --ignore-scripts --no-audit --no-fund
-tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
-export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
 node tools/verify-source.cjs
 node tools/verify-all.cjs
 bash tools/verify-pack.sh
@@ -13,14 +10,23 @@ bash tools/verify-pack.sh
 
 Source verification checks the 25-component catalog against the actual gallery array, manifest names, known HTML/CSS/JS entrypoints and unique original image hashes; original illustrated manifests must remain private, and production scripts must retain the local interaction boundary. The component suite checks each model at 930, 390, and 320 CSS pixels, including reduced motion at the smallest width, actual choice/undo actions, layout overflow, images, and user-triggered downloads. Gallery scenarios exercise the chapter search, category filters, embedded native interactions and correct resizing. The clean offline illustrated archive check verifies that each independently packaged component can actually install locally.
 
-The neutral and built artifact versions use the same existing assertions and explicit root override:
+## Historical archive and Pages checks
 
-```sh
-node tools/stage-code-packages.cjs dist/code-only
-COMPONENT_ROOT="$PWD/dist/code-only/staged" node tools/verify-all.cjs
-node tools/build-pages.cjs _site
-COMPONENT_ROOT="$PWD/_site" node tools/verify-all.cjs
-npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
-```
+The baseline neutral stage and artifact/root override were used for the v0.1.0 release. That format included neutral geometry and HTML, and its browser tests are historical evidence rather than proof of the proposed narrower candidate. The old stage and publisher are not new candidate instructions. Do not invoke old staging or publication during this deferred work.
 
-The original and neutral editions must preserve text outputs, actual local state and download behavior, not pixel-identical artwork. Image decoding and SVG MIME type are explicitly checked. Use an empty build or staging folder and never reuse a failed artifact for publication. The [actual successful gallery run](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/actions/runs/51745760962) verified all three roots plus packaging; the [read-only audit](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/actions/runs/51745760936) passed with the locked dependency files. A later code change requires fresh verification; this record is not a permanent guarantee.
+The existing Pages builder assembles the illustrated gallery plus SEO metadata and sitemap. Source browser and built-artifact checks are separate from original-code-only archives. The [historical successful gallery run](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/actions/runs/51745760962) and [historical locked audit](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/actions/runs/51745760936) establish that revision's recorded result, not a permanent security guarantee or a new test run.
+
+## New candidate verification (deferred)
+
+When separately authorized, review the exact source revision and candidate allowlist for original JS/CSS, code-focused documents/license and necessary package metadata, with source-side type-only contracts describing actual native state. Exclude HTML, illustration files, neutral SVG replacement artwork, examples and unrelated source. Prepare local offline variants only under approved scope; static or package checks do not authorize registry calls.
+
+For each clean offline consumer, verify exact installed JS and CSS resource paths, expected original bytes, and native interaction with separately authorized compatible test markup. The browser must not silently fall back to source runtime. Check model outcomes and local safe export content where actual tests exercise them. Keep source gallery, package archive and hosted deployment evidence separate.
+
+The source tests cover model counts, selection, rejection, undo, page layout, image decoding, native input events and local downloads. Use invented inputs. Evidence and decorative scale examples are fictional model arithmetic, not real investigative or substance workflows. No actual dangerous substance, health or personal data should appear in fixtures.
+
+Any failed or unavailable browser setup, invalid archive, unexpected path or rights concern is a blocker, not a passing result. Record exact revision, test status and limitations. See [packages](PACKAGES.md), [release](RELEASE.md), [accessibility](ACCESSIBILITY.md).
+
+
+## Source-native and installed archive fixture checks
+
+All 25 controls have independent source-derived native scenario fixtures and selector declarations. The shared runner executes them using silent native interactions at 930, 390 and 320 CSS pixels (smallest viewport requests reduced motion). Installed modes use actual offline archives in a temporary consumer with a matching standalone DOM and no decorative artwork; original JS/CSS byte checks prevent fallback to repository code. Source and installed cases are fictional local UI exercises only. The source-side declarations are not packaged. Test-only dependencies remain separate from the dependency-free runtime.
