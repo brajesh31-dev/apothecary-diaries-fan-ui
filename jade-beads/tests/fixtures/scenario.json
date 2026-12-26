@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "component": "jade-beads",
+  "scenario": "increment and carry",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#number",
+      "expected": "123"
+    },
+    {
+      "kind": "count",
+      "selector": "#abacus .bead[data-active=\"true\"]",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#bead-controls .row:nth-child(3) button:nth-of-type(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#number",
+          "expected": "124"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#carry"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#number",
+          "expected": "125"
+        },
+        {
+          "kind": "text",
+          "selector": "#bead-controls .row:nth-child(3) strong",
+          "expected": "Ones 5"
+        },
+        {
+          "kind": "count",
+          "selector": "#abacus .bead[data-active=\"true\"]",
+          "expected": 8
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#number",
+          "expected": "0"
+        },
+        {
+          "kind": "count",
+          "selector": "#abacus .bead[data-active=\"true\"]",
+          "expected": 0
+        }
+      ]
+    }
+  ]
+}
