@@ -8,4 +8,4 @@ Historical public GitHub Packages and the explicit [v0.1.0 code-only release att
 
 Playwright is a separately installed, development-only browser-test runtime. The integrity-locked manifest identifies its exact versions and upstream license; it is not a production runtime dependency of these controls. Do not include developer credentials, browser binaries, or unrelated private files in release artifacts.
 
-The proposed deferred v0.1.1 original-code-only artifact is narrower: reviewed JS/CSS runtime, approved code docs/license and metadata, no HTML, source art, neutral SVG replacement or examples. Original runtime-generated decorative geometry and a separate bundled artwork asset are distinct. No preparation or registry submission is authorized by this notice.
+The proposed verified GitHub v0.1.1 original-code-only artifact is narrower: reviewed JS/CSS runtime, approved code docs/license and metadata, no HTML, source art, neutral SVG replacement or examples. Original runtime-generated decorative geometry and a separate bundled artwork asset are distinct. No preparation or registry submission is authorized by this notice.
