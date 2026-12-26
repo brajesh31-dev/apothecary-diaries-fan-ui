@@ -11,7 +11,7 @@ This is an unofficial local educational fan UI collection, not a diagnostic, med
 | Queue or appointment order changes | Read the chapter's actual model constraints and inspect native fields and visible output. No real appointment occurs. |
 | Invalid capacity, color or geometry | Compare authored limits and rejection feedback; these outputs are local decorative models. |
 | Local download not created | Check native button state and browser downloads. No upload/server action is expected. |
-| Existing package versus future candidate confusion | Historical v0.1.0 neutral HTML/art package differs from deferred v0.1.1 JS/CSS-only candidate. Do not guess registry versions or request secrets. |
+| Existing package versus future candidate confusion | Historical v0.1.0 neutral HTML/art package differs from verified GitHub v0.1.1 JS/CSS-only candidate. Do not guess registry versions or request secrets. |
 
 Report a genuine issue using the existing issue templates. Include exact chapter, revision, browser, viewport, expected and actual state, native reproduction and sanitized screenshots only if needed. Use invented values rather than private correspondence, real evidence or sensitive records.
 
