@@ -18,10 +18,18 @@ This is an independent, unofficial fan-themed demonstration. Artwork frames the 
 
 Open the complete [standalone page](index.html) and keep its [stylesheet](courtyard-appointments.css), [runtime](courtyard-appointments.js) and original source asset paths. The script runs in its own browser document and its selectors are document-wide; it is not a custom element or importable class. Use iframe isolation for multiple components. Its real inputs and outputs are described in [API](API.md); no synthetic custom event or public constructor is supplied.
 
-Reserved package identity: `@brajesh31-dev/apothecary-courtyard-appointments@0.1.0` ([manifest](package.json)). Existing illustrated source and historical v0.1.0 records remain separate; [integration guidance](INTEGRATION.md) distinguishes historical v0.1.0 versus the separate proposed exact JS/CSS-only v0.1.1; no new publication is asserted. Public npm remains deferred. MIT applies to original code only ([license](LICENSE)).
+Reserved package identity: `@brajesh31-dev/apothecary-courtyard-appointments@0.1.0` ([manifest](package.json)). Existing illustrated source and historical v0.1.0 records remain separate; [integration guidance](INTEGRATION.md) distinguishes historical v0.1.0 versus the separate verified exact JS/CSS-only GitHub v0.1.1 preview. Public npm remains deferred. MIT applies to original code only ([license](LICENSE)).
 
 ## Verification
 
 Check touching interval no overlap, reverse invalid and reset default2, candidate row counts. No real calendar or booking.
 
 The documentation audit verified JavaScript syntax without executing it, relative links and the source-derived fixture schema. The scenario data are proposed native interaction checks, not a report that a browser ran them. No new source, artwork, music/audio, export file or public artifact was produced.
+
+Install the verified original-code preview with GitHub Packages authentication:
+
+```sh
+npm install --registry=https://npm.pkg.github.com @brajesh31-dev/apothecary-courtyard-appointments@0.1.1
+```
+
+Verified GitHub Packages identity: `@brajesh31-dev/apothecary-courtyard-appointments@0.1.1`. See the [distribution inventory](../docs/STAGING-INVENTORY.md) for exact archives and hashes. Public npm staging remains deferred.
