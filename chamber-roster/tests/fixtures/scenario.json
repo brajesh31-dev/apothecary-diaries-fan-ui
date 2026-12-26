@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "component": "chamber-roster",
+  "scenario": "assign neutral",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2/7 OCCUPIED"
+    },
+    {
+      "kind": "count",
+      "selector": "#rooms .card",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "Paper helper"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#name",
+          "expected": "Paper helper"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#assign"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/7 OCCUPIED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#assign"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/7 OCCUPIED"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Room full, duplicate name or empty label."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#rooms .card:first-child .row:last-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/7 OCCUPIED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/7 OCCUPIED"
+        }
+      ]
+    }
+  ]
+}
