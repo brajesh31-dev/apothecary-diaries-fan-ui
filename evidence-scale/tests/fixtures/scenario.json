@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "component": "evidence-scale",
+  "scenario": "model heavier left",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#difference",
+      "expected": "Left heavier by 1"
+    },
+    {
+      "kind": "attribute",
+      "selector": "#beam",
+      "name": "transform",
+      "expected": "rotate(-4 170 90)"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#left",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "Left heavier by 3"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#beam",
+          "expected": "rotate(-12 170 90)",
+          "name": "transform"
+        },
+        {
+          "kind": "count",
+          "selector": "#left-blocks rect",
+          "expected": 5
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "Right heavier by 3"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#beam",
+          "name": "transform",
+          "expected": "rotate(12 170 90)"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#equalize"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "Balanced"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#beam",
+          "name": "transform",
+          "expected": "rotate(0 170 90)"
+        }
+      ]
+    }
+  ]
+}
