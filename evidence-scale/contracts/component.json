@@ -1,0 +1,85 @@
+{
+  "component": "evidence-scale",
+  "baseline": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "package": "@brajesh31-dev/apothecary-evidence-scale",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "left": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "6",
+        "value": "3"
+      }
+    },
+    "right": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "6",
+        "value": "2"
+      }
+    },
+    "equalize": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "swap": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "scale": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 340 230"
+      }
+    },
+    "beam": {
+      "tag": "g",
+      "attributes": {}
+    },
+    "left-blocks": {
+      "tag": "g",
+      "attributes": {}
+    },
+    "right-blocks": {
+      "tag": "g",
+      "attributes": {}
+    },
+    "difference": {
+      "tag": "div",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "l-label": {
+      "tag": "output",
+      "attributes": {}
+    },
+    "r-label": {
+      "tag": "output",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "evidence-scale.js",
+  "illustration": "assets/evidence-scale.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
