@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "component": "case-notes",
+  "scenario": "save neutral and search",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "1/1 NOTES"
+    },
+    {
+      "kind": "count",
+      "selector": "#notes .card",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Paper record"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#title",
+          "expected": "Paper record"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#body",
+        "value": "A small square on the desk."
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#body",
+          "expected": "A small square on the desk."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/2 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": "Paper record"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/2 NOTES"
+        },
+        {
+          "kind": "text",
+          "selector": "#notes .card h3",
+          "expected": "Paper record"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#notes .card .actions button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/1 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/2 NOTES"
+        },
+        {
+          "kind": "text",
+          "selector": "#notes .card h3",
+          "expected": "Paper record"
+        }
+      ]
+    }
+  ]
+}
