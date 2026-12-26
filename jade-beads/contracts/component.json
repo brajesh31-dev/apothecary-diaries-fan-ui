@@ -1,0 +1,51 @@
+{
+  "component": "jade-beads",
+  "baseline": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "package": "@brajesh31-dev/apothecary-jade-beads",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "carry": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "abacus": {
+      "tag": "div",
+      "attributes": {
+        "class": "abacus"
+      }
+    },
+    "number": {
+      "tag": "div",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "bead-controls": {
+      "tag": "div",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "jade-beads.js",
+  "illustration": "assets/jade-beads.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
