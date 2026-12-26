@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "component": "courtyard-appointments",
+  "scenario": "touching intervals",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2 OVERLAPS"
+    },
+    {
+      "kind": "count",
+      "selector": "#schedule .schedule-row",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#start",
+        "value": "10:30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 OVERLAPS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#end",
+        "value": "11:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 OVERLAPS"
+        },
+        {
+          "kind": "text",
+          "selector": "#conflicts",
+          "expected": "No conflicts."
+        },
+        {
+          "kind": "count",
+          "selector": "#schedule .schedule-row",
+          "expected": 4
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#start",
+        "value": "11:30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "INVALID INTERVAL"
+        },
+        {
+          "kind": "count",
+          "selector": "#schedule .schedule-row",
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 OVERLAPS"
+        },
+        {
+          "kind": "count",
+          "selector": "#schedule .schedule-row",
+          "expected": 4
+        }
+      ]
+    }
+  ]
+}
