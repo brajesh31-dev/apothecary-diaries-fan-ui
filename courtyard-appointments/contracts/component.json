@@ -1,0 +1,57 @@
+{
+  "component": "courtyard-appointments",
+  "baseline": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "package": "@brajesh31-dev/apothecary-courtyard-appointments",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "start": {
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "10:15"
+      }
+    },
+    "end": {
+      "tag": "input",
+      "attributes": {
+        "type": "time",
+        "value": "11:15"
+      }
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "schedule": {
+      "tag": "div",
+      "attributes": {
+        "class": "schedule"
+      }
+    },
+    "conflicts": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "courtyard-appointments.js",
+  "illustration": "assets/courtyard-appointments.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
