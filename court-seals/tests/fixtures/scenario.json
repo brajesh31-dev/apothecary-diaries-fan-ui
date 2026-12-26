@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "component": "court-seals",
+  "scenario": "Enter TEST, choose Diamond then empty initials, check em dash and one geometric path.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "LEAF SEAL"
+    },
+    {
+      "kind": "text",
+      "selector": "#letters",
+      "expected": "JADE"
+    },
+    {
+      "kind": "count",
+      "selector": "#emblem path",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#initials",
+        "value": "TEST"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#letters",
+          "expected": "TEST"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "diamond"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DIAMOND SEAL"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#emblem path",
+          "attribute": "d",
+          "expected": "M160 45 228 112 160 180 92 112Z"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ink",
+        "value": "#224466"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#emblem path",
+          "attribute": "stroke",
+          "expected": "#224466"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#letters",
+          "attribute": "fill",
+          "expected": "#224466"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#initials",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#letters",
+          "expected": "—"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#motif",
+        "value": "circle"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CIRCLE SEAL"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
