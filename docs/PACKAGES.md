@@ -24,7 +24,7 @@ The candidate is not a self-contained HTML gallery or runtime API. Integrating h
 
 ## Registry and preparation status
 
-Actual npm staging, login, registry polling, publishing and new release actions remain deferred. The three-scope offline preparation produces local validation variants only; it does not authorize any registry submission. Do not invoke the historical neutral-stage publisher for the narrower v0.1.1 candidate. Keep v0.1.0 versions unchanged. Confirm actual version, archive bytes, rights scope, authorization, registry destination and installed behavior before any later publication claim.
+Actual public npm staging, login, polling and publishing remain deferred; GitHub v0.1.1 is verified. The three-scope offline preparation produces local validation variants only; it does not authorize any registry submission. Do not invoke the historical neutral-stage publisher for the narrower v0.1.1 candidate. Keep v0.1.0 versions unchanged. Confirm actual version, archive bytes, rights scope, authorization, registry destination and installed behavior before any later publication claim.
 
 Read [installation](INSTALLATION.md), [testing](TESTING.md), [release](RELEASE.md) and [notice](../NOTICE.md).
 
@@ -37,3 +37,8 @@ node tools/verify-apoth-code-packages.mjs --source . --output /tmp/apoth-code-on
 ```
 
 The 25 eligible original runtimes and umbrella create 26 archives per scope (78 total). All 78 local isolated offline installs, 300 exact original JS/CSS byte comparisons, 528 installed export resolutions and 159 deterministic archive/evidence/checksum replay files passed. The original approved MIT source is preserved and the archive includes generated native markup requirements but no HTML, artwork or type-only declarations. The newly written source-side selector declarations describe the native markup, not runtime APIs. Public npm staging remains deferred. Historical v0.1.0 packages and release remain untouched.
+
+
+## Verified original-code GitHub preview
+
+The [exact distribution inventory](STAGING-INVENTORY.md) records the 26 verified public GitHub package versions and 26 new named releases, all 78 attachment hashes/sizes and the 52 public npm archives prepared but not submitted. The 25 original controls and all earlier v0.1.0 package versions remain preserved. All source, installed-package, security and live Pages checks passed; the preview contains no illustrated HTML, artwork, media or newly generated type-side documentation.
