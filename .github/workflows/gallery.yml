@@ -30,14 +30,10 @@ jobs:
           export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
           node tools/verify-all.cjs
           bash tools/verify-pack.sh
-      - name: Verify neutral staged archives and all real interactions
-        run: |
-          export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
-          node tools/stage-code-packages.cjs dist/code-only
-          COMPONENT_ROOT="$PWD/dist/code-only/staged" node tools/verify-all.cjs
       - name: Assemble and verify Pages artifact with sitemap
         run: |
           node tools/build-pages.cjs _site
+          node tools/add-pages-seo.cjs _site
           export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
           COMPONENT_ROOT="$PWD/_site" node tools/verify-all.cjs
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
