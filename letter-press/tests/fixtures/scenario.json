@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "component": "letter-press",
+  "scenario": "neutral type proof",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "20 PX / 1.6 LH"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Paper desk"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#heading",
+          "expected": "Paper desk"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#body",
+        "value": "A square beside a frame."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#letter",
+          "expected": "A square beside a frame."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "24"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "24 PX / 1.6 LH"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#spacing",
+        "value": "18"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "24 PX / 1.8 LH"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#font",
+        "value": "Arial,sans-serif"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "24 PX / 1.8 LH"
+        },
+        {
+          "kind": "text",
+          "selector": "#heading",
+          "expected": "Paper desk"
+        },
+        {
+          "kind": "text",
+          "selector": "#letter",
+          "expected": "A square beside a frame."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#spacing",
+        "value": "14"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "24 PX / 1.4 LH"
+        }
+      ]
+    }
+  ]
+}
