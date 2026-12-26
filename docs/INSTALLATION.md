@@ -14,7 +14,7 @@ Source archives are private manifests containing the full local illustration tre
 
 ## Proposed original-code-only candidate
 
-The deferred v0.1.1 candidate contains reviewed original JS/CSS and approved code-focused documentation/license/metadata (type-only source contracts where applicable). It deliberately contains no component HTML, gallery art, neutral replacement SVG, example artifact or source illustrations. Do not interpret an older historical package command as permission to stage or install a proposed registry version; actual npm staging and submission remain deferred.
+The verified GitHub v0.1.1 candidate contains reviewed original JS/CSS and approved code-focused documentation/license/metadata (type-only source contracts where applicable). It deliberately contains no component HTML, gallery art, neutral replacement SVG, example artifact or source illustrations. Do not interpret an older historical package command as permission to stage or install a proposed registry version; actual npm staging and submission remain deferred.
 
 Only when a particular reviewed local code archive exists and is authorized, a separate consumer project can install that exact archive:
 
@@ -40,3 +40,8 @@ Use original or appropriately licensed independent artwork and text. The source 
 | Candidate cannot resolve | No publication claimed; do not guess registry version or authenticate unnecessarily. |
 
 Development browser tests use pinned Playwright and Chromium separately from runtime. If the runtime is not available, report browser checks pending rather than bypassing installer restrictions. See [testing](TESTING.md), [architecture](ARCHITECTURE.md) and [packages](PACKAGES.md).
+
+
+## Verified original-code GitHub preview
+
+The [exact distribution inventory](STAGING-INVENTORY.md) records the 26 verified public GitHub package versions and 26 new named releases, all 78 attachment hashes/sizes and the 52 public npm archives prepared but not submitted. The 25 original controls and all earlier v0.1.0 package versions remain preserved. All source, installed-package, security and live Pages checks passed; the preview contains no illustrated HTML, artwork, media or newly generated type-side documentation.
