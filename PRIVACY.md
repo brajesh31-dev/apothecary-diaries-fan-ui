@@ -18,4 +18,4 @@ The illustrated Pages source uses local image files and chapter documents, but t
 
 Do not include real records, credentials, artwork rights documents, private notes or sensitive files in public issues, screenshots, fixtures or release artifacts. Report security concerns via [SECURITY](SECURITY.md). Any future network service, tracking, authentication or persistence would need an explicit reviewed design describing fields, purpose, recipients, retention and consent. No such feature is implied by the current source.
 
-Proposed v0.1.1 original JS/CSS code distribution excludes HTML/art/examples and uses approved code docs/license/metadata only; local test fixture data remains separate. Actual npm staging and release actions are deferred. See [architecture](docs/ARCHITECTURE.md) and [packages](docs/PACKAGES.md).
+Verified v0.1.1 original JS/CSS code distribution excludes HTML/art/examples and uses approved code docs/license/metadata only; local test fixture data remains separate. Public npm staging remains deferred; GitHub v0.1.1 distribution is verified. See [architecture](docs/ARCHITECTURE.md) and [packages](docs/PACKAGES.md).
