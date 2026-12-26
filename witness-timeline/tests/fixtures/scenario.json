@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "component": "witness-timeline",
+  "scenario": "Insert default minute390 then add a generic invented sample at minute540; undo latest then original new insertion.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3 EVENTS"
+    },
+    {
+      "kind": "count",
+      "selector": "#events .event",
+      "expected": 3
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#insert"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 EVENTS"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#events .event:first-child",
+          "attribute": "data-minute",
+          "expected": "390"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#event",
+        "value": "Paper sample"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#minute",
+        "value": "540"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#insert"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 EVENTS"
+        },
+        {
+          "kind": "count",
+          "selector": "#events [data-minute=\"540\"]",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 EVENTS"
+        },
+        {
+          "kind": "count",
+          "selector": "#events [data-minute=\"540\"]",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 EVENTS"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#minute",
+        "value": "1440"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#insert"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 EVENTS"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Enter a description and minute from 0 to 1439."
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
