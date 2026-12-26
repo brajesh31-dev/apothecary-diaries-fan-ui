@@ -14,6 +14,12 @@ Inputs, select values, text and generated exports are local demonstration conten
 
 ## Verification and remediation
 
-Reproduce reported behavior on the affected chapter and supported browser widths. Run original browser checks, source/link contracts where available, clean local archive installation and an advisory audit for the test runtime before release. If a package version or deployment is already published, do not overwrite existing registry artifacts; publish a separately tested revision. Keep private vulnerability reporting, CodeQL, alerts, required checks and legitimate security proposals intact. The maintainer's main-only history does not authorize bypassing protections. Ensure code-only packaging substitutes neutral decoration instead of distributing fan-inspired raster artwork, and never send repository credentials to unrelated domains.
+Reproduce reported behavior on the affected chapter and supported browser widths. Run original browser checks, source/link contracts where available, clean local archive installation and an advisory audit for the test runtime before release. If a package version or deployment is already published, do not overwrite existing registry artifacts; publish a separately tested revision. Keep private vulnerability reporting, CodeQL, alerts, required checks and legitimate security proposals intact. The maintainer's main-only history does not authorize bypassing protections. Historical v0.1.0 neutral-art/HTML archives remain immutable. Proposed v0.1.1 original-code-only scope excludes all HTML, original and replacement artwork, gallery assets and example files; audit exact path and content eligibility before future authorized preparation. Actual staging, registry and publication are deferred. Never send credentials to unrelated domains.
 
 See [contributing](CONTRIBUTING.md), [source design](DESIGN.md), and the [component catalog](catalog.json).
+
+## Additional data and artifact safeguards
+
+The decorative evidence scale, route, calendar and ink/weight models do not represent clinical, diagnostic, forensic or harmful-substance guidance. Never use actual patient, confidential evidence or poison/substance data in a security test. Message Fold is a toy alphabet transformation and must not be represented as protection for sensitive text.
+
+Candidate verification must compare exact installed JS/CSS resource bytes to approved original source and avoid source fallback. Keep authorization, archive integrity, hosted results and package visibility separate. Historical publication and audit evidence does not prove future artifact security. See [privacy](PRIVACY.md), [packages](docs/PACKAGES.md) and [testing](docs/TESTING.md).
