@@ -1,0 +1,65 @@
+{
+  "component": "case-notes",
+  "baseline": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "package": "@brajesh31-dev/apothecary-case-notes",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "title": {
+      "tag": "input",
+      "attributes": {
+        "maxlength": "50",
+        "value": "Lantern report"
+      }
+    },
+    "query": {
+      "tag": "input",
+      "attributes": {
+        "type": "search"
+      }
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "export": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "notes": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "body": {
+      "tag": "textarea",
+      "attributes": {
+        "rows": "3",
+        "maxlength": "400"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "case-notes.js",
+  "illustration": "assets/case-notes.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
