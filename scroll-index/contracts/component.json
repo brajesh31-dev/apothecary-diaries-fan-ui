@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "component": "scroll-index",
+  "baselineCommit": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "source": {
+    "entry": "index.html",
+    "script": "scroll-index.js",
+    "style": "scroll-index.css",
+    "art": "assets/scroll-index.webp",
+    "sha256": {
+      "index.html": "18126e4e6030452a5ecb3ab7d27d8c2f77999676e8e32aad596292245e475fa2",
+      "scroll-index.js": "11c7e695559c28f9f99412f852e5a7b0f903021d6468d19ddcb75609d9a31a0c",
+      "scroll-index.css": "dd65f17cd9517fc3f1035adb0056f4c54c7a9bd4e380e807727d11589e5ca811"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/apothecary-scroll-index",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.1",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.1 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#query",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Case-insensitive title substring",
+      "markupAttributes": {
+        "id": "query",
+        "type": "search"
+      }
+    },
+    {
+      "selector": "#shelf",
+      "domType": "HTMLSelectElement",
+      "event": "change",
+      "behavior": "All/East/West",
+      "markupAttributes": {
+        "id": "shelf"
+      }
+    },
+    {
+      "selector": "#sort",
+      "domType": "HTMLSelectElement",
+      "event": "change",
+      "behavior": "title/pages",
+      "markupAttributes": {
+        "id": "sort"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Reset view and detail",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    },
+    {
+      "selector": "#scrolls",
+      "domType": "HTMLDivElement",
+      "event": "generated button click",
+      "behavior": "Show corresponding static record",
+      "markupAttributes": {
+        "id": "scrolls",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#scrolls",
+      "domType": "HTMLDivElement",
+      "state": "Filtered sorted named buttons with data-pages",
+      "markupAttributes": {
+        "id": "scrolls",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#detail",
+      "domType": "HTMLDivElement",
+      "state": "Selected static record",
+      "markupAttributes": {
+        "id": "detail",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n SCROLLS",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Details opened",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Five fixed invented records title/shelf/pages. Query lowercased title substring without trim, shelf All or exact East/West, conjunctive; sort filtered new array by title localeCompare or pages ascending. Draw named native buttons with data-pages. Selecting a button writes literal title · shelf · pages to detail and status; later query/filter/sort does not clear previously selected details even if hidden. Reset clears query/shelf, sets title sort and explicitly clears detail. No records, actual reading history, export or storage.",
+  "boundary": "Invented stationery index, not actual private archive, reading records, case evidence, protected texts or external services."
+}
