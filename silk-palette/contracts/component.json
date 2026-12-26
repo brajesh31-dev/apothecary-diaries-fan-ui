@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "component": "silk-palette",
+  "baselineCommit": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "source": {
+    "entry": "index.html",
+    "script": "silk-palette.js",
+    "style": "silk-palette.css",
+    "art": "assets/silk-palette.webp",
+    "sha256": {
+      "index.html": "b1f71c00716bc9897c640a18635ced3b4f395ac67e3c5a526350380d329997d5",
+      "silk-palette.js": "71daa06d4e4e36361e113a832f6f2eaf686241b382e73e0969e0faa6c0badf4f",
+      "silk-palette.css": "de8d2abe3ad551453e9738ba8cee74e187d79ad806776c6b35aa393b4bb65dfd"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/apothecary-silk-palette",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.1",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.1 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#a",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Native hex color A",
+      "markupAttributes": {
+        "id": "a",
+        "type": "color",
+        "value": "#40664f"
+      }
+    },
+    {
+      "selector": "#b",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Native hex color B",
+      "markupAttributes": {
+        "id": "b",
+        "type": "color",
+        "value": "#b97745"
+      }
+    },
+    {
+      "selector": "#ratio",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "0–100 percent B",
+      "markupAttributes": {
+        "id": "ratio",
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "value": "50"
+      }
+    },
+    {
+      "selector": "#swap",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Swap A/B complement ratio",
+      "markupAttributes": {
+        "id": "swap"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Local palette JSON",
+      "markupAttributes": {
+        "id": "save"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#sw1",
+      "domType": "HTMLDivElement",
+      "state": "A background",
+      "markupAttributes": {
+        "id": "sw1"
+      }
+    },
+    {
+      "selector": "#sw2",
+      "domType": "HTMLDivElement",
+      "state": "B background",
+      "markupAttributes": {
+        "id": "sw2"
+      }
+    },
+    {
+      "selector": "#mix",
+      "domType": "HTMLDivElement",
+      "state": "Mixed background",
+      "markupAttributes": {
+        "id": "mix"
+      }
+    },
+    {
+      "selector": "#hex",
+      "domType": "HTMLPreElement",
+      "state": "Uppercase hex",
+      "markupAttributes": {
+        "id": "hex",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#percent",
+      "domType": "HTMLOutputElement",
+      "state": "Integer percent B",
+      "markupAttributes": {
+        "id": "percent"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "DIGITAL BLEND",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Swap message",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Two native color values parsed as RGB channels, ratio slider 0–100 -> t ratio/100. Each mixed channel uses Math.round(A*(1-t)+B*t); hex lowercase internal and displayed uppercase. This is interpolation of numeric RGB channels, not gamma-correct light or practical dye mixing. Swap exchanges A/B and complements slider so result mathematically unchanged; output percent B changes. Save invokes render and downloads silk-palette.json containing a,b,mix (hex strings), ratio fractional number 0–1, pretty-printed two spaces plus trailing newline. No network or persistence.",
+  "boundary": "Fictional digital color arithmetic only, not dyes, ingredients, substances, real materials, chemistry or practical mixing advice."
+}
