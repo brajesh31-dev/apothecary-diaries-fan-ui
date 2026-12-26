@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "component": "moon-window",
+  "scenario": "Default50.0%; Full100.0%, New0.0% empty path, Last quarter50.0% and waning.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "WAXING MODEL"
+    },
+    {
+      "kind": "text",
+      "selector": "#lit",
+      "expected": "50.0% illuminated"
+    },
+    {
+      "kind": "value",
+      "selector": "#phase",
+      "expected": "25"
+    },
+    {
+      "kind": "text",
+      "selector": "#phase-label",
+      "expected": "25% cycle"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Full"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#lit",
+          "expected": "100.0% illuminated"
+        },
+        {
+          "kind": "value",
+          "selector": "#phase",
+          "expected": "50"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "New"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#lit",
+          "expected": "0.0% illuminated"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#light",
+          "attribute": "d",
+          "expected": ""
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Last quarter"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#lit",
+          "expected": "50.0% illuminated"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "WANING MODEL"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#phase",
+        "value": "100"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#lit",
+          "expected": "0.0% illuminated"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "WANING MODEL"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#light",
+          "attribute": "d",
+          "expected": ""
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
