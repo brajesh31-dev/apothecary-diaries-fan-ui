@@ -1,0 +1,70 @@
+{
+  "component": "lantern-queue",
+  "baseline": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "package": "@brajesh31-dev/apothecary-lantern-queue",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "name": {
+      "tag": "input",
+      "attributes": {
+        "maxlength": "30",
+        "value": "Garden guest"
+      }
+    },
+    "priority": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "0",
+          "label": "Standard"
+        },
+        {
+          "value": "1",
+          "label": "Ceremony"
+        }
+      ]
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "serve": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "next-ticket": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "queue": {
+      "tag": "ol",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "lantern-queue.js",
+  "illustration": "assets/lantern-queue.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
