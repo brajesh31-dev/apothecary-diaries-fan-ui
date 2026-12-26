@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "component": "festival-banner",
+  "scenario": "four neutral flowers",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3 MOTIFS"
+    },
+    {
+      "kind": "count",
+      "selector": "#motifs > g",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#repeat",
+        "value": "4"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 MOTIFS"
+        },
+        {
+          "kind": "count",
+          "selector": "#motifs > g",
+          "expected": 4
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "flower"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#motifs circle",
+          "expected": 24
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#label",
+        "value": "Paper fair"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#caption",
+          "expected": "Paper fair"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ink",
+        "value": "#587c4e"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 MOTIFS"
+        },
+        {
+          "kind": "count",
+          "selector": "#motifs > g",
+          "expected": 4
+        },
+        {
+          "kind": "count",
+          "selector": "#motifs circle",
+          "expected": 24
+        },
+        {
+          "kind": "text",
+          "selector": "#caption",
+          "expected": "Paper fair"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shape",
+        "value": "circle"
+      },
+      "expect": [
+        {
+          "kind": "count",
+          "selector": "#motifs circle",
+          "expected": 4
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#repeat",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 MOTIFS"
+        },
+        {
+          "kind": "count",
+          "selector": "#motifs > g",
+          "expected": 1
+        },
+        {
+          "kind": "attribute",
+          "selector": "#motifs circle",
+          "name": "cx",
+          "expected": "170"
+        }
+      ]
+    }
+  ]
+}
