@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "component": "scroll-bookmark",
+  "scenario": "save and restore",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "25.0% READ"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#restore",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#total",
+        "value": "200"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "15.0% READ"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#page",
+        "value": "50"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "25.0% READ"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#restore",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#page",
+        "value": "100"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "50.0% READ"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#restore"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "25.0% READ"
+        },
+        {
+          "kind": "text",
+          "selector": "#label",
+          "expected": "Page 50/200"
+        },
+        {
+          "kind": "text",
+          "selector": "#remaining",
+          "expected": "150 pages remain"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#total",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "100.0% READ"
+        },
+        {
+          "kind": "text",
+          "selector": "#label",
+          "expected": "Page 20/20"
+        }
+      ]
+    }
+  ]
+}
