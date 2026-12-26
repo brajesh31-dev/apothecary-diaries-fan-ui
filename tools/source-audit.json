@@ -1,0 +1,1498 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "repo": "brajesh31-dev/apothecary-diaries-fan-ui",
+  "version": "0.1.1",
+  "licenseSha256": "ba88a26a8a383fe25e32b15afd3a0ea56959d990c8505b80c1cecaf231125fc6",
+  "umbrellaBaseName": "apothecary-diaries-fan-ui",
+  "currentControls": 25,
+  "held": [],
+  "eligible": [
+    {
+      "slug": "evidence-desk",
+      "baseName": "apothecary-evidence-desk",
+      "description": "Search fictional case evidence, filter its source, and pin a clue to the review tray.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "clues",
+          "element": "div"
+        },
+        {
+          "id": "pinned",
+          "element": "p"
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "source",
+          "element": "select",
+          "options": [
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            }
+          ]
+        },
+        {
+          "id": "only",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "evidence-desk/evidence-desk.js": "162d62759320f39c4ae028d24c3e012cdf48ae5300b42039b2f2c270e89d3dd3",
+        "evidence-desk/evidence-desk.css": "9455f590a9645fd07e9d7165dce49ae4e47b4073c67ccf2a8dc5eac194e88d12"
+      }
+    },
+    {
+      "slug": "witness-timeline",
+      "baseName": "apothecary-witness-timeline",
+      "description": "Insert fictional witness events, sort by actual time, and reverse the most recent addition.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "events",
+          "element": "ol"
+        },
+        {
+          "id": "event",
+          "element": "input",
+          "value": "Lantern arrived",
+          "maxlength": "45"
+        },
+        {
+          "id": "minute",
+          "element": "input",
+          "type": "number",
+          "value": "390",
+          "min": "0",
+          "max": "1439"
+        },
+        {
+          "id": "insert",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "witness-timeline/witness-timeline.js": "b3bd52e49b39f271ae5e78c38e2302a809a628a54c0e21e1312ffbb19779c79d",
+        "witness-timeline/witness-timeline.css": "b8834ee0a476684ce47580919d8893a1c242903262886729f650ffa0754a2fe6"
+      }
+    },
+    {
+      "slug": "clue-lattice",
+      "baseName": "apothecary-clue-lattice",
+      "description": "Cycle a fictional 3×3 association matrix through unknown, excluded, and confirmed; undo or reset marks.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "matrix",
+          "element": "div"
+        },
+        {
+          "id": "legend",
+          "element": "p"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "clue-lattice/clue-lattice.js": "1c4e49587d2d86812a69e0899b9de3884e1989f6497e93eb2759dddb22c43ce2",
+        "clue-lattice/clue-lattice.css": "4b6f17493a6805507be88989011372eae52681da2ed2a0c178467886e9ba5800"
+      }
+    },
+    {
+      "slug": "court-seals",
+      "baseName": "apothecary-court-seals",
+      "description": "Personalize a decorative fictional court seal with initials and geometric emblem; export the actual SVG.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "seal",
+          "element": "svg",
+          "viewbox": "0 0 320 280"
+        },
+        {
+          "id": "emblem",
+          "element": "g"
+        },
+        {
+          "id": "letters",
+          "element": "text",
+          "x": "160",
+          "y": "219",
+          "font-size": "35",
+          "text-anchor": "middle"
+        },
+        {
+          "id": "initials",
+          "element": "input",
+          "value": "JADE",
+          "maxlength": "5"
+        },
+        {
+          "id": "motif",
+          "element": "select",
+          "options": [
+            {
+              "value": "leaf"
+            },
+            {
+              "value": "circle"
+            },
+            {
+              "value": "diamond"
+            }
+          ]
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#9b463f"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "court-seals/court-seals.js": "4864cc3cb5c09eba6c965a9f0be3a234d25744d00f3a4ec00d1da601b42e963d",
+        "court-seals/court-seals.css": "0e0451f5ab42ce3c98a090d648c9501d7a3c1bb95b491e095b714a5f73762743"
+      }
+    },
+    {
+      "slug": "silk-palette",
+      "baseName": "apothecary-silk-palette",
+      "description": "Blend two digital silk colors in a real RGB interpolation and export the selected palette values.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sw1",
+          "element": "div"
+        },
+        {
+          "id": "mix",
+          "element": "div"
+        },
+        {
+          "id": "sw2",
+          "element": "div"
+        },
+        {
+          "id": "hex",
+          "element": "pre"
+        },
+        {
+          "id": "a",
+          "element": "input",
+          "type": "color",
+          "value": "#40664f"
+        },
+        {
+          "id": "b",
+          "element": "input",
+          "type": "color",
+          "value": "#b97745"
+        },
+        {
+          "id": "percent",
+          "element": "output"
+        },
+        {
+          "id": "ratio",
+          "element": "input",
+          "type": "range",
+          "value": "50",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "silk-palette/silk-palette.js": "71daa06d4e4e36361e113a832f6f2eaf686241b382e73e0969e0faa6c0badf4f",
+        "silk-palette/silk-palette.css": "de8d2abe3ad551453e9738ba8cee74e187d79ad806776c6b35aa393b4bb65dfd"
+      }
+    },
+    {
+      "slug": "courtyard-map",
+      "baseName": "apothecary-courtyard-map",
+      "description": "Choose two fictional palace areas, close garden paths, and find the shortest available route on a miniature map.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "map",
+          "element": "svg",
+          "viewbox": "0 0 340 250",
+          "aria-label": "Fictional courtyard routes"
+        },
+        {
+          "id": "edges",
+          "element": "g"
+        },
+        {
+          "id": "nodes",
+          "element": "g"
+        },
+        {
+          "id": "route",
+          "element": "p"
+        },
+        {
+          "id": "from",
+          "element": "select",
+          "options": [
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            }
+          ]
+        },
+        {
+          "id": "to",
+          "element": "select",
+          "options": [
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            }
+          ]
+        },
+        {
+          "id": "closed",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "courtyard-map/courtyard-map.js": "04a11970d9420ba4a647df2290e5b98b83bacfe930a3ce05d57096653a5b2185",
+        "courtyard-map/courtyard-map.css": "944553bf1b0a921ecead71cac79b879e96dc64866c43323754881d90195bef0e"
+      }
+    },
+    {
+      "slug": "gift-ledger",
+      "baseName": "apothecary-gift-ledger",
+      "description": "Allocate decorated fictional gift crates within a shared 12-slot storage capacity.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "shelf",
+          "element": "div"
+        },
+        {
+          "id": "balance",
+          "element": "p"
+        },
+        {
+          "id": "allocations",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "gift-ledger/gift-ledger.js": "2072fb498d77ca77a3caa56ebc800339c7a9a975b68886bf8cd4969f23e6ff71",
+        "gift-ledger/gift-ledger.css": "80e4a52ee392751a84b4c160277f99a1e8dc3d90cad49d10b650eab51d4f2d44"
+      }
+    },
+    {
+      "slug": "lantern-hours",
+      "baseName": "apothecary-lantern-hours",
+      "description": "Read a fictional palace clock, shift its time by selectable quarter-hour steps, and observe calendar-day wrapping.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ticks",
+          "element": "g"
+        },
+        {
+          "id": "hour",
+          "element": "line",
+          "stroke": "#774735"
+        },
+        {
+          "id": "minute-hand",
+          "element": "line",
+          "stroke": "#50735a"
+        },
+        {
+          "id": "readout",
+          "element": "div"
+        },
+        {
+          "id": "time",
+          "element": "input",
+          "type": "time",
+          "value": "23:30"
+        },
+        {
+          "id": "offset",
+          "element": "output"
+        },
+        {
+          "id": "shift",
+          "element": "input",
+          "type": "range",
+          "value": "60",
+          "min": "-180",
+          "max": "180",
+          "step": "15"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lantern-hours/lantern-hours.js": "9a0593de6a58bdbc652b7c937509433cbe2932a03f931ea0e309609d28c8a475",
+        "lantern-hours/lantern-hours.css": "cfec857f0a1fcaf59867a07d706e3da8872d74036370c8a1be5bca60c5ceea9d"
+      }
+    },
+    {
+      "slug": "message-fold",
+      "baseName": "apothecary-message-fold",
+      "description": "Experiment with a toy Caesar shift on Latin letters, preserving punctuation and case. Decode the same text with a reversible setting.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "output",
+          "element": "p"
+        },
+        {
+          "id": "message",
+          "element": "textarea",
+          "rows": "4",
+          "maxlength": "200",
+          "value": "Jade at dawn."
+        },
+        {
+          "id": "shift-label",
+          "element": "output"
+        },
+        {
+          "id": "shift",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "0",
+          "max": "25"
+        },
+        {
+          "id": "mode",
+          "element": "select",
+          "options": [
+            {
+              "value": "encode"
+            },
+            {
+              "value": "decode"
+            }
+          ]
+        },
+        {
+          "id": "use",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "message-fold/message-fold.js": "c7bd094b4348437341c84e1422f5da4d1e6b8bd393fa699233c827a9095d4447",
+        "message-fold/message-fold.css": "40c1785da94cd2f561a331e495d4c66245304c0734d1ec2874cd6648bdbd6585"
+      }
+    },
+    {
+      "slug": "scroll-index",
+      "baseName": "apothecary-scroll-index",
+      "description": "Browse invented palace archive scrolls by title, shelf and page count; choose a scroll to reveal its recorded details.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "scrolls",
+          "element": "div"
+        },
+        {
+          "id": "detail",
+          "element": "div"
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "shelf",
+          "element": "select",
+          "options": [
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            }
+          ]
+        },
+        {
+          "id": "sort",
+          "element": "select",
+          "options": [
+            {
+              "value": "title"
+            },
+            {
+              "value": "pages"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "scroll-index/scroll-index.js": "11c7e695559c28f9f99412f852e5a7b0f903021d6468d19ddcb75609d9a31a0c",
+        "scroll-index/scroll-index.css": "dd65f17cd9517fc3f1035adb0056f4c54c7a9bd4e380e807727d11589e5ca811"
+      }
+    },
+    {
+      "slug": "garden-tiles",
+      "baseName": "apothecary-garden-tiles",
+      "description": "Arrange a small decorative tile mosaic with a working mirror mode and undo full tile edits.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tiles",
+          "element": "div"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "id": "mirror",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "garden-tiles/garden-tiles.js": "400367653ac6ae453f3f416f6063651cb2a937a030344f98e6bd97d451553eac",
+        "garden-tiles/garden-tiles.css": "d806c60f39c2d02c2411e88290656be428146cd61ab94441d9de8009ddca7e86"
+      }
+    },
+    {
+      "slug": "moon-window",
+      "baseName": "apothecary-moon-window",
+      "description": "Slide a normalized moon-cycle model to calculate illumination and draw its matching visible light geometry.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "moonview",
+          "element": "svg",
+          "viewbox": "0 0 300 240"
+        },
+        {
+          "id": "light",
+          "element": "path",
+          "fill": "#f1dcb0"
+        },
+        {
+          "id": "lit",
+          "element": "p"
+        },
+        {
+          "id": "phase-label",
+          "element": "output"
+        },
+        {
+          "id": "phase",
+          "element": "input",
+          "type": "range",
+          "value": "25",
+          "min": "0",
+          "max": "100",
+          "additionalControlSelector": "button[data-pos]",
+          "additionalControlValues": "0, 25, 50, 75; optional native preset buttons"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "moon-window/moon-window.js": "283a716bd6f6d6705a3294da9250a5e7abf5d10eeb30963a0857b8e054b4d545",
+        "moon-window/moon-window.css": "787cf0bf9ff75b72587242a8493da9c5effe6ffc7ef666f1735222c48fcf473e"
+      }
+    },
+    {
+      "slug": "tea-tray",
+      "baseName": "apothecary-tea-tray",
+      "description": "Arrange decorative cup and paper tokens on a fictional serving tray, with real empty slots and clearing.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tray",
+          "element": "div"
+        },
+        {
+          "id": "contents",
+          "element": "p"
+        },
+        {
+          "id": "token",
+          "element": "select",
+          "options": [
+            {
+              "value": "jade"
+            },
+            {
+              "value": "gold"
+            },
+            {
+              "value": "paper"
+            },
+            {
+              "value": ""
+            }
+          ]
+        },
+        {
+          "id": "random",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tea-tray/tea-tray.js": "db615b4093c067d0a8bf960ca11324ea9bd9b79ef879dfc0152627b7067871c7",
+        "tea-tray/tea-tray.css": "f72cd915457c6157a99e3529ea90f0a74b8019c14397bd0e0c81ffa99256c635"
+      }
+    },
+    {
+      "slug": "chamber-roster",
+      "baseName": "apothecary-chamber-roster",
+      "description": "Allocate fictional attendants into three palace rooms with exact occupancy limits and reversible releases.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "rooms",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Lantern bearer",
+          "maxlength": "30"
+        },
+        {
+          "id": "room",
+          "element": "select",
+          "options": [
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            },
+            {
+              "value": ""
+            }
+          ]
+        },
+        {
+          "id": "assign",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "chamber-roster/chamber-roster.js": "e210a3a4e52f851b4ecec7b7df0f480c7811343a45993b71260080bef6ef60b4",
+        "chamber-roster/chamber-roster.css": "eb950d6136f5bec8d91ffce64646fb459e617ed266564b398610227ef7de9d15"
+      }
+    },
+    {
+      "slug": "paper-measure",
+      "baseName": "apothecary-paper-measure",
+      "description": "Set fictional paper width, locked aspect ratio and border margins to see the exact printable area in a scaled diagram.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "measure",
+          "element": "svg",
+          "viewbox": "0 0 320 270"
+        },
+        {
+          "id": "outer",
+          "element": "rect",
+          "fill": "#f9eac8",
+          "stroke": "#7b7255"
+        },
+        {
+          "id": "inner",
+          "element": "rect",
+          "fill": "#a8b89b",
+          "stroke": "#698063"
+        },
+        {
+          "id": "area",
+          "element": "div"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "number",
+          "value": "180",
+          "min": "50",
+          "max": "300"
+        },
+        {
+          "id": "ratio",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "0.75"
+            },
+            {
+              "value": "0.5"
+            }
+          ]
+        },
+        {
+          "id": "margin-label",
+          "element": "output"
+        },
+        {
+          "id": "margin",
+          "element": "input",
+          "type": "range",
+          "value": "10",
+          "min": "0",
+          "max": "20"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "paper-measure/paper-measure.js": "94f015ed318fdcff5d113cde9abaf5298ad5f96d954c59ef2339a8cc6efb8237",
+        "paper-measure/paper-measure.css": "621bde568c5d4a064026cb873bc08aba5389e168eeee17beb7bfbc3be8e73553"
+      }
+    },
+    {
+      "slug": "festival-banner",
+      "baseName": "apothecary-festival-banner",
+      "description": "Draw a fictional palace festival banner using repeat count, motif and color controls; download its exact vector artwork.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "banner",
+          "element": "svg",
+          "viewbox": "0 0 340 280"
+        },
+        {
+          "id": "motifs",
+          "element": "g"
+        },
+        {
+          "id": "caption",
+          "element": "text",
+          "x": "170",
+          "y": "211",
+          "font-size": "18",
+          "text-anchor": "middle"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "diamond"
+            },
+            {
+              "value": "flower"
+            },
+            {
+              "value": "circle"
+            }
+          ]
+        },
+        {
+          "id": "repeat-label",
+          "element": "output"
+        },
+        {
+          "id": "repeat",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "1",
+          "max": "6"
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#a84c45"
+        },
+        {
+          "id": "label",
+          "element": "input",
+          "value": "PALACE FESTIVAL",
+          "maxlength": "22"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "festival-banner/festival-banner.js": "29cfea0fafae8786926a0300b7bc5208dd93403da9df6e439f778262bbb89e01",
+        "festival-banner/festival-banner.css": "b74f7e7ecbbb387c94647cd1d895614b0daaaa4f87075ce2d61da8665449c77b"
+      }
+    },
+    {
+      "slug": "ink-comparison",
+      "baseName": "apothecary-ink-comparison",
+      "description": "Compare digital ink and paper colors using the actual WCAG contrast ratio and inspect a live type specimen.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sample",
+          "element": "div"
+        },
+        {
+          "id": "rating",
+          "element": "p"
+        },
+        {
+          "id": "ratio",
+          "element": "div"
+        },
+        {
+          "id": "paper",
+          "element": "input",
+          "type": "color",
+          "value": "#fff7df"
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#35493b"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "preset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ink-comparison/ink-comparison.js": "71f01ca2442436999802bfc47027f736c114a9cafa4baf858217a39c0fd4c7be",
+        "ink-comparison/ink-comparison.css": "2e98d352128b68e069af571f7538e56603a1f8bae0b6c81c874ff787487750d6"
+      }
+    },
+    {
+      "slug": "lantern-queue",
+      "baseName": "apothecary-lantern-queue",
+      "description": "Add fictional paper tickets, serve the priority-aware FIFO queue, and undo the most recent service.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "next-ticket",
+          "element": "div"
+        },
+        {
+          "id": "queue",
+          "element": "ol"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Garden guest",
+          "maxlength": "30"
+        },
+        {
+          "id": "priority",
+          "element": "select",
+          "options": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "serve",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lantern-queue/lantern-queue.js": "d83cff14b7fd5e420fb040f7bf1d70348ca1405fcb2a0a858e6d0ea64a81e813",
+        "lantern-queue/lantern-queue.css": "b85dca4f88728886909b1be722808058033c94c70aca7decda5a4b67de30385b"
+      }
+    },
+    {
+      "slug": "courtyard-appointments",
+      "baseName": "apothecary-courtyard-appointments",
+      "description": "Enter a model appointment and detect actual interval conflicts against a fictional palace schedule.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "schedule",
+          "element": "div"
+        },
+        {
+          "id": "conflicts",
+          "element": "p"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "time",
+          "value": "10:15"
+        },
+        {
+          "id": "end",
+          "element": "input",
+          "type": "time",
+          "value": "11:15"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "courtyard-appointments/courtyard-appointments.js": "99c616e66de14ed71ac3fe6b1a8a397815a05444584b82a21d964fd09db315a6",
+        "courtyard-appointments/courtyard-appointments.css": "691c724e7fe8e8ba22ce6dad45a2ccb2281d28bec9bedfbed45edf7ac98f24fe"
+      }
+    },
+    {
+      "slug": "case-notes",
+      "baseName": "apothecary-case-notes",
+      "description": "Create, edit, search, delete and restore original fictional case notes, then export the current text locally.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notes",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Lantern report",
+          "maxlength": "50"
+        },
+        {
+          "id": "body",
+          "element": "textarea",
+          "rows": "3",
+          "maxlength": "400",
+          "value": "Fictional garden observation."
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "case-notes/case-notes.js": "3bca26ede853ed4997d3fefbd007fc4ca83dab6e65d009ca1a18b7f886446f33",
+        "case-notes/case-notes.css": "6ce13e201ae6f0d1f1eaa53c007242354a387b8560f16da95b251b4d63eb2804"
+      }
+    },
+    {
+      "slug": "scroll-bookmark",
+      "baseName": "apothecary-scroll-bookmark",
+      "description": "Move an actual model bookmark through a fictional manuscript, save a page and restore it in this session.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "read",
+          "element": "div"
+        },
+        {
+          "id": "ribbon",
+          "element": "div"
+        },
+        {
+          "id": "label",
+          "element": "strong"
+        },
+        {
+          "id": "progress",
+          "element": "progress",
+          "max": "1"
+        },
+        {
+          "id": "remaining",
+          "element": "p"
+        },
+        {
+          "id": "total",
+          "element": "input",
+          "type": "number",
+          "value": "120",
+          "min": "1",
+          "max": "1000"
+        },
+        {
+          "id": "page-label",
+          "element": "output"
+        },
+        {
+          "id": "page",
+          "element": "input",
+          "type": "range",
+          "value": "30",
+          "min": "0",
+          "max": "120"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "restore",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "scroll-bookmark/scroll-bookmark.js": "27911b299ad744bc164e8c60c951e07fc0c03791eaa035d2446844904a63c45b",
+        "scroll-bookmark/scroll-bookmark.css": "e62cd36395387f9d2cc9b19568e176673055d836f764294941736c649795e832"
+      }
+    },
+    {
+      "slug": "jade-beads",
+      "baseName": "apothecary-jade-beads",
+      "description": "Move jade bead counters for ones, tens and hundreds to calculate an actual three-digit place-value total.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "abacus",
+          "element": "div"
+        },
+        {
+          "id": "number",
+          "element": "div"
+        },
+        {
+          "id": "bead-controls",
+          "element": "div"
+        },
+        {
+          "id": "carry",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "jade-beads/jade-beads.js": "534fd88a4a0a31082259a61f2b3ebd32bcfe3ae2c7779a1a4c22cabb35b08491",
+        "jade-beads/jade-beads.css": "81be5a89c70e43fc444b9e4700ab3a734465dd34c11229e1d1063b1df5891f6f"
+      }
+    },
+    {
+      "slug": "room-inspection",
+      "baseName": "apothecary-room-inspection",
+      "description": "Inspect a fictional room by completing a set of independent decorative inventory checks and exporting an exact checklist state.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "progress",
+          "element": "progress",
+          "max": "1"
+        },
+        {
+          "id": "all",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "download",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "room-inspection/room-inspection.js": "a16e0e99f7ccd96cef0130d5247643f1269fa0dae2fd1e81addb1cd28ca3039a",
+        "room-inspection/room-inspection.css": "2564d3adcf6ba314c23575a10e52e2fdd6bcb6b280403b80046ba1707ff319c3"
+      }
+    },
+    {
+      "slug": "evidence-scale",
+      "baseName": "apothecary-evidence-scale",
+      "description": "Compare fictional decorative block weights on a responsive balance beam with exact model-unit differences.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "scale",
+          "element": "svg",
+          "viewbox": "0 0 340 230"
+        },
+        {
+          "id": "beam",
+          "element": "g"
+        },
+        {
+          "id": "left-blocks",
+          "element": "g"
+        },
+        {
+          "id": "right-blocks",
+          "element": "g"
+        },
+        {
+          "id": "difference",
+          "element": "div"
+        },
+        {
+          "id": "l-label",
+          "element": "output"
+        },
+        {
+          "id": "left",
+          "element": "input",
+          "type": "range",
+          "value": "3",
+          "min": "0",
+          "max": "6"
+        },
+        {
+          "id": "r-label",
+          "element": "output"
+        },
+        {
+          "id": "right",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "0",
+          "max": "6"
+        },
+        {
+          "id": "equalize",
+          "element": "button"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "evidence-scale/evidence-scale.js": "645c2e9cfac54b6824d29bdd516fe82a1d17fc596d3231312a44952707e70950",
+        "evidence-scale/evidence-scale.css": "c77ec95a17f2decd4304dd43be6fc44204ae37ed9dcc991671355e86e95a250b"
+      }
+    },
+    {
+      "slug": "letter-press",
+      "baseName": "apothecary-letter-press",
+      "description": "Compose a fictional court letter and apply live typography settings, color and spacing; export matching CSS.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stationery",
+          "element": "div"
+        },
+        {
+          "id": "heading",
+          "element": "h2"
+        },
+        {
+          "id": "letter",
+          "element": "p"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "A quiet dispatch",
+          "maxlength": "40"
+        },
+        {
+          "id": "body",
+          "element": "textarea",
+          "rows": "3",
+          "maxlength": "250",
+          "value": "The lantern rests beside the gate. All records are ready for the morning."
+        },
+        {
+          "id": "size-label",
+          "element": "output"
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "20",
+          "min": "14",
+          "max": "30"
+        },
+        {
+          "id": "spacing-label",
+          "element": "output"
+        },
+        {
+          "id": "spacing",
+          "element": "input",
+          "type": "range",
+          "value": "16",
+          "min": "10",
+          "max": "24"
+        },
+        {
+          "id": "font",
+          "element": "select",
+          "options": [
+            {
+              "value": "Georgia,serif"
+            },
+            {
+              "value": "Arial,sans-serif"
+            },
+            {
+              "value": "monospace"
+            }
+          ]
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "letter-press/letter-press.js": "faeac3f7e862568c104960c97bb85e877248a5f48503aacf91944c74f6754c66",
+        "letter-press/letter-press.css": "8232677a72567797d776db10b68fb67b3de5d9fe358e1c65cea047f33bedcbb7"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "All examples are ordinary fictional local design, geometry, mystery and planning records. No franchise character data, dialogue, lyrics, audio, medical, substance or poison advice is included. Source bytes unchanged; original illustrated gallery and historical v0.1.0 distribution remain untouched."
+}
