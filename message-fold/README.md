@@ -1,53 +1,41 @@
 # Message Fold
 
-![Original unofficial illustrated Message Fold palace scene](assets/message-fold.webp)
+![Original unofficial chapter illustration](assets/message-fold.webp)
 
-Experiment with a toy Caesar shift on Latin letters, preserving punctuation and case. Decode the same text with a reversible setting.
+Existing independent local Palace Mystery UI model in The Apothecary Diaries unofficial fan collection. Original fictional examples, not real medical, substance, poison or harmful advice.
 
-**Chapter:** Reading & records · Toy cipher. This is one independently usable, locally controlled document from the unofficial Apothecary Diaries Fan UI.
+[Standalone](index.html) · [API](API.md) · [Usage](USAGE.md) · [Accessibility](ACCESSIBILITY.md) · [Testing](TESTING.md) · [Integration](INTEGRATION.md)
 
-## Run this component
+## Actual model and controls
 
-Open [live standalone demo](https://brajesh31-dev.github.io/apothecary-diaries-fan-ui/message-fold/), or serve the source repository using loopback HTTP. The original document's HTML, CSS, JavaScript, and art are in this folder; it requires no production JavaScript dependencies. Keep assets beside the entrypoint.
+Toy local Caesar shift on ASCII letters A–Z/a–z only, slider 0–25 default3. Encode shifts forward, decode negative, modulo26 and original upper/lowercase; digits, punctuation, whitespace, and non-ASCII letters unchanged. Summary JS string.length in UTF-16 code units, not grapheme count. Use output as input copies current literal output back, toggles mode, redraws inverse using same shift. Download toy-cipher.txt exact current output text/plain;charset=utf-8, no extra newline, temporary URL revoked. Not encryption/security and no external sharing.
 
-## Worked interaction
+## Worked sample
 
-Default output Mdgh dw gdzq. Use output as input restores Jade at dawn.; downloaded toy-cipher.txt contains restored message.
+Set A! z with shift3 encode => D! c; Use output as input reverses to A! z in decode.
 
-## State and integration contract
+The [fixture](tests/fixtures/scenario.json) specifies native interactive actions and expected outputs grounded in existing source; no current browser PASS is asserted by this documentation. Reopening the standalone document restores fresh closure state. No custom element, runtime export or network service.
 
-A toy alphabet rotation is not cryptographic protection for private information. Observable DOM: `#output, Use output as input`. This recipe is grounded in the existing real browser assertions, not a proposed future behavior.
-
-The selectors identify real outputs or native controls in this component's standalone document; do not inject its existing script into a shared host DOM. For independent instances, use a separate document or iframe pointed at the installed folder's `index.html` with a meaningful iframe title. A reset or undo must update the visible state and actual model together; refreshing the component creates a new page-local instance. Keyboard users should be able to focus and activate native controls without using the image itself as an input.
-
-## Local illustrated source archive
-
-From the root of the source repository:
+## Local source and code-only preview
 
 ```sh
-npm pack ./message-fold --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-apothecary-message-fold-0.1.0.tgz --ignore-scripts
+npm pack ./message-fold --offline --ignore-scripts
 ```
 
-The illustrated source manifest is intentionally private. The [public neutral code-only package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-message-fold) was independently verified at v0.1.0. With your authorized GitHub Packages session, install the exact code-only version:
+Run from full repository root for the illustrated local source archive, including existing HTML/art. It is not the new v0.1.1 code-only artifact. Install the actual authorized tarball in a fresh local directory offline, with lifecycle scripts disabled.
+
+The existing v0.1.0 release and historical neutral-source package are unchanged. The separate planned v0.1.1 preview is eligible exact original JS/CSS, with package metadata and original-software notices, no HTML, artwork, neutral replacement scene, source fixtures or applications. Types here are source-side developer declarations, not runtime APIs or guaranteed shipped files. Compatible authorized native markup is required. After actual verified GitHub Packages availability and authentication only:
 
 ```sh
-npm install @brajesh31-dev/apothecary-message-fold@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/apothecary-message-fold@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The [code-only release](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/releases/tag/v0.1.0) also provides the neutral tarball and SHA256SUMS. The automatically generated repository source archives contain illustrated source, not the verified code-only release attachments. Never publish the illustrated local archive to a registry. The main-branch guide is maintained separately from the immutable published version.
+This is a conditional coordinate, not a claim of current publication. Public npm submission is deferred.
 
-## QA
+## Boundaries and accessibility
 
-From the source repository root, use the integrity-locked Playwright test runtime and the existing dedicated chapter tests:
+Toy alphabet exercise with original sample strings, not secure encryption, credential handling, protected text or communications.
 
-```sh
-export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
-TEST_ONLY=message-fold node tools/test-components.cjs
-```
+Native textarea/range/select labels, visible output and count. Test mixed case, nonletters preserved, wrap and keyboard inverse/download. No real protected data or text privacy promise.
 
-These assertions exercise the real model with fictional inputs at 930, 390, and 320 CSS pixels; the smallest width checks reduced motion. Verify actual image loading and no horizontal overflow. A runtime or download failure is a failure, not a reason to weaken an assertion.
-
-## License and boundaries
-
-Original software MIT; original unofficial fan-inspired illustration and underlying anime property remain excluded. No real-world case records, medical advice or externally synchronized data. [Source catalog](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/catalog.json) · [Design notes](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/DESIGN.md) · [Security policy](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/SECURITY.md) · [Contribution guide](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/CONTRIBUTING.md).
+Original illustrated source and license remain intact. MIT applies to original software only, not anime IP or artwork. No affiliation or official materials.
