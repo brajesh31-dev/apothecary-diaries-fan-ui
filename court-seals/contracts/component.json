@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "component": "court-seals",
+  "baselineCommit": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "source": {
+    "entry": "index.html",
+    "script": "court-seals.js",
+    "style": "court-seals.css",
+    "art": "assets/court-seals.webp",
+    "sha256": {
+      "index.html": "b6194ef710f4a8b145966bcc13efd86a598b977ea5c8421ac6a4e6e16809f0fc",
+      "court-seals.js": "4864cc3cb5c09eba6c965a9f0be3a234d25744d00f3a4ec00d1da601b42e963d",
+      "court-seals.css": "0e0451f5ab42ce3c98a090d648c9501d7a3c1bb95b491e095b714a5f73762743"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/apothecary-court-seals",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.1",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.1 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#initials",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "maxlength5 native user label",
+      "markupAttributes": {
+        "id": "initials",
+        "maxlength": "5",
+        "value": "JADE"
+      }
+    },
+    {
+      "selector": "#motif",
+      "domType": "HTMLSelectElement",
+      "event": "change",
+      "behavior": "leaf/circle/diamond",
+      "markupAttributes": {
+        "id": "motif"
+      }
+    },
+    {
+      "selector": "#ink",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Native ink color",
+      "markupAttributes": {
+        "type": "color",
+        "id": "ink",
+        "value": "#9b463f"
+      }
+    },
+    {
+      "selector": "#export",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Local SVG download",
+      "markupAttributes": {
+        "id": "export"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#seal",
+      "domType": "SVGSVGElement",
+      "state": "Original geometric SVG",
+      "markupAttributes": {
+        "id": "seal",
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewbox": "0 0 320 280"
+      }
+    },
+    {
+      "selector": "#emblem",
+      "domType": "SVGGElement",
+      "state": "Single generated path with chosen stroke",
+      "markupAttributes": {
+        "id": "emblem"
+      }
+    },
+    {
+      "selector": "#letters",
+      "domType": "SVGTextElement",
+      "state": "Literal text or — and fill",
+      "markupAttributes": {
+        "x": "160",
+        "y": "219",
+        "text-anchor": "middle",
+        "font-family": "Georgia",
+        "font-size": "35",
+        "id": "letters"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "Motif + SEAL",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Decorative export notice",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Native initials maxlength5 default JADE, color #9b463f, motif leaf/circle/diamond default leaf (circle option visible as Moon). Input updates letters textContent or em dash if empty, fill chosen ink; motif change replaces emblem group with one fixed original geometric path, stroke ink width8 fill none. Summary uppercase motif + SEAL. Export serializes actual #seal SVG via XMLSerializer into court-decorative-seal.svg image/svg+xml; string Blob adds no trailing newline and temporary URL revoked. No real seal functionality, credential verification, external art or upload.",
+  "boundary": "Fictional decorative emblem only; no official document/seal, impersonation, credentials, protected art, real identity or medical advice. Use invented initials."
+}
