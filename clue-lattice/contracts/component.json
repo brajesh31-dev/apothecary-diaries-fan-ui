@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "component": "clue-lattice",
+  "baselineCommit": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "source": {
+    "entry": "index.html",
+    "script": "clue-lattice.js",
+    "style": "clue-lattice.css",
+    "art": "assets/clue-lattice.webp",
+    "sha256": {
+      "index.html": "b1997710b07b347e2dbdcb8167622b7e7f3fd6f07580bca11c5559cbbda9b0ff",
+      "clue-lattice.js": "1c4e49587d2d86812a69e0899b9de3884e1989f6497e93eb2759dddb22c43ce2",
+      "clue-lattice.css": "4b6f17493a6805507be88989011372eae52681da2ed2a0c178467886e9ba5800"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/apothecary-clue-lattice",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.1",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.1 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#matrix",
+      "domType": "HTMLDivElement",
+      "event": "generated button click",
+      "behavior": "9 named association cells cycle actual state",
+      "markupAttributes": {
+        "id": "matrix",
+        "class": "matrix"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Restore previous full board",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Snapshot then clear all cells",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#matrix",
+      "domType": "HTMLDivElement",
+      "state": "Grid of named buttons with data-state 0/1/2",
+      "markupAttributes": {
+        "id": "matrix",
+        "class": "matrix"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n CONFIRMED",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Undo restored or grid cleared",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Nine state values 0 unknown, 1 excluded, 2 confirmed, starting all0. Native cell click snapshots full board then cycles (value+1)%3. A newly confirmed cell sets every other cell in the same row or column to excluded, including any previously confirmed one there. Cycling a confirmed cell to unknown does not restore former exclusions; only Undo replaces full previous snapshot. Reset snapshots current board and clears all; Undo disabled without history. Summary number of confirmed cells, not proof of a solved mystery. Generated labels combine object, location and state; no solver or external evidence.",
+  "boundary": "Abstract invented label puzzle only; not evidence analysis of real people, diagnosis, medicine or investigation."
+}
