@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "component": "lantern-queue",
+  "scenario": "priority sample",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2 WAITING"
+    },
+    {
+      "kind": "count",
+      "selector": "#queue > li",
+      "expected": 2
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "Paper guest"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#name",
+          "expected": "Paper guest"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#priority",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#priority",
+          "expected": "1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 WAITING"
+        },
+        {
+          "kind": "text",
+          "selector": "#next-ticket",
+          "expected": "NEXT \u00b7 Paper guest"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#queue > li:first-child",
+          "expected": "3",
+          "name": "data-id"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#serve"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 WAITING"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Served Paper guest"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 WAITING"
+        },
+        {
+          "kind": "text",
+          "selector": "#next-ticket",
+          "expected": "NEXT \u00b7 Paper guest"
+        }
+      ]
+    }
+  ]
+}
