@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "component": "moon-window",
+  "baselineCommit": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "source": {
+    "entry": "index.html",
+    "script": "moon-window.js",
+    "style": "moon-window.css",
+    "art": "assets/moon-window.webp",
+    "sha256": {
+      "index.html": "baf5f3eb8e486172da7c99252fedec9b3821f9140bbc64c303b8dbab72e85711",
+      "moon-window.js": "283a716bd6f6d6705a3294da9250a5e7abf5d10eeb30963a0857b8e054b4d545",
+      "moon-window.css": "787cf0bf9ff75b72587242a8493da9c5effe6ffc7ef666f1735222c48fcf473e"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/apothecary-moon-window",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.1",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.1 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#phase",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "0–100 normalized cycle",
+      "markupAttributes": {
+        "id": "phase",
+        "type": "range",
+        "min": "0",
+        "max": "100",
+        "value": "25"
+      }
+    },
+    {
+      "selector": "[data-pos]",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Set preset New/Quarter/Full/Last quarter",
+      "markupAttributes": {
+        "data-pos": [
+          "0",
+          "25",
+          "50",
+          "75"
+        ]
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#moonview",
+      "domType": "SVGSVGElement",
+      "state": "Decorative SVG",
+      "markupAttributes": {
+        "id": "moonview",
+        "viewbox": "0 0 300 240"
+      }
+    },
+    {
+      "selector": "#light",
+      "domType": "SVGPathElement",
+      "state": "Calculated path d",
+      "markupAttributes": {
+        "id": "light",
+        "fill": "#f1dcb0"
+      }
+    },
+    {
+      "selector": "#lit",
+      "domType": "HTMLParagraphElement",
+      "state": "One-decimal percent illuminated",
+      "markupAttributes": {
+        "id": "lit",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#phase-label",
+      "domType": "HTMLOutputElement",
+      "state": "Percent cycle",
+      "markupAttributes": {
+        "id": "phase-label"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "WAXING MODEL or WANING MODEL",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Normalized range0..100 default25 converts p slider/100, k=cos(2πp), visible fraction f=(1-k)/2; text (100f).toFixed(1)%, phase label p*100% cycle. At near-full f≥.99999 entire circle path; at tiny f≤.00001 empty path; intermediate SVG arcs use waxing/waning sweep and horizontal radius max(.001,abs(k)*91). Summary p≤.5 WAXING MODEL else WANING MODEL (0/50 included waxing by implementation). Preset native buttons data-pos0,25,50,75 set slider then render. Model p is normalized input, not real lunar calendar or astronomical observation. No time/coordinates/network/export.",
+  "boundary": "Fictional trigonometric visual model, not actual Moon phases, sky/time prediction, field observation or astronomical instrument."
+}
