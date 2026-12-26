@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "component": "lantern-hours",
+  "scenario": "Default00:30 next day; set time00:15 shift−60 gives23:15 previous day; shift0 same day; restore.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "LOCAL CLOCK"
+    },
+    {
+      "kind": "text",
+      "selector": "#readout",
+      "expected": "00:30 · next day"
+    },
+    {
+      "kind": "text",
+      "selector": "#offset",
+      "expected": "+60 min"
+    },
+    {
+      "kind": "count",
+      "selector": "#ticks line",
+      "expected": 12
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#time",
+        "value": "00:15"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#shift",
+        "value": "-60"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#readout",
+          "expected": "23:15 · previous day"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#minute-hand",
+          "attribute": "transform",
+          "expected": "rotate(90 130 130)"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#shift",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#readout",
+          "expected": "00:15 · same day"
+        },
+        {
+          "kind": "text",
+          "selector": "#offset",
+          "expected": "+0 min"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#readout",
+          "expected": "00:30 · next day"
+        },
+        {
+          "kind": "value",
+          "selector": "#shift",
+          "expected": "60"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
