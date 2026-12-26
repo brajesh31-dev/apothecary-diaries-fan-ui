@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "component": "tea-tray",
+  "scenario": "Fill Slot2 with Jade, rotate: Slot3 Jade cup, count unchanged; clear all.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3/8 FILLED"
+    },
+    {
+      "kind": "count",
+      "selector": "#tray button",
+      "expected": 8
+    },
+    {
+      "kind": "count",
+      "selector": "#tray [data-item=\"empty\"]",
+      "expected": 5
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Slot 2 Empty"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4/8 FILLED"
+        },
+        {
+          "kind": "count",
+          "selector": "#tray [data-item=\"jade\"]",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#random"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4/8 FILLED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#tray button:nth-child(3)",
+          "attribute": "aria-label",
+          "expected": "Slot 3 Jade cup"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#token",
+        "value": ""
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Slot 3 Jade cup"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/8 FILLED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/8 FILLED"
+        },
+        {
+          "kind": "count",
+          "selector": "#tray [data-item=\"empty\"]",
+          "expected": 8
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
