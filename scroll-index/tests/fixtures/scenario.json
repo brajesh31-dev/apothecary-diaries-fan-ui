@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "component": "scroll-index",
+  "scenario": "East shelf sorted by pages; first Silk dispatch, select Garden ledger, filter to West and note detail persists; reset clear.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 SCROLLS"
+    },
+    {
+      "kind": "text",
+      "selector": "#detail",
+      "expected": "Select a scroll."
+    },
+    {
+      "kind": "count",
+      "selector": "#scrolls button",
+      "expected": 5
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shelf",
+        "value": "East"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 SCROLLS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#sort",
+        "value": "pages"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#scrolls button:first-child",
+          "expected": "Silk dispatch"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#scrolls button:first-child",
+          "attribute": "data-pages",
+          "expected": "28"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Garden ledger"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#detail",
+          "expected": "Garden ledger · East shelf · 42 pages"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shelf",
+        "value": "West"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SCROLLS"
+        },
+        {
+          "kind": "text",
+          "selector": "#detail",
+          "expected": "Garden ledger · East shelf · 42 pages"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 SCROLLS"
+        },
+        {
+          "kind": "text",
+          "selector": "#detail",
+          "expected": "Select a scroll."
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
