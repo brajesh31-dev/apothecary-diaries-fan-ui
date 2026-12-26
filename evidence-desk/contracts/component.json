@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "component": "evidence-desk",
+  "baselineCommit": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "source": {
+    "entry": "index.html",
+    "script": "evidence-desk.js",
+    "style": "evidence-desk.css",
+    "art": "assets/evidence-desk.webp",
+    "sha256": {
+      "index.html": "ff28199110d8d9a35747dd597bb811d94634c68051ba770d4a42cf915f3f18dd",
+      "evidence-desk.js": "162d62759320f39c4ae028d24c3e012cdf48ae5300b42039b2f2c270e89d3dd3",
+      "evidence-desk.css": "9455f590a9645fd07e9d7165dce49ae4e47b4073c67ccf2a8dc5eac194e88d12"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/apothecary-evidence-desk",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.1",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.1 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#query",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Literal case-insensitive label substring",
+      "markupAttributes": {
+        "id": "query",
+        "type": "search",
+        "placeholder": "Silk, garden…"
+      }
+    },
+    {
+      "selector": "#source",
+      "domType": "HTMLSelectElement",
+      "event": "change",
+      "behavior": "All or exact source",
+      "markupAttributes": {
+        "id": "source"
+      }
+    },
+    {
+      "selector": "#only",
+      "domType": "HTMLInputElement",
+      "event": "change",
+      "behavior": "Restrict visible clues to pinned",
+      "markupAttributes": {
+        "id": "only",
+        "type": "checkbox"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Restore filter defaults only",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    },
+    {
+      "selector": "#clues",
+      "domType": "HTMLDivElement",
+      "event": "generated button click",
+      "behavior": "Toggle corresponding pin",
+      "markupAttributes": {
+        "class": "cards",
+        "id": "clues"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "Visible/6 CLUES",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#clues",
+      "domType": "HTMLDivElement",
+      "state": "Filtered cards and pressed state",
+      "markupAttributes": {
+        "class": "cards",
+        "id": "clues"
+      }
+    },
+    {
+      "selector": "#pinned",
+      "domType": "HTMLParagraphElement",
+      "state": "TRAY · names or No pins",
+      "markupAttributes": {
+        "class": "paper",
+        "id": "pinned"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Local clue tray updated",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Six immutable invented clue label/source records. Query is case-insensitive name substring, not source text and not trimmed. Source select All or exact Garden/Hall/Archive, and only-pinned checkbox intersect with query. Pins stored as original record index Set independent of visible filters. Pin toggles membership; drawn cards use aria-pressed and same Pin label in both states, tray lists pinned names in insertion order or No pins. Reset clears query/source/only but preserves pin Set. Rebuilt cards can replace focused Pin node. No persistence, real case data, export or adjudication.",
+  "boundary": "Invented craft objects and case labels only; no real investigation, people, medical/substance or harmful advice."
+}
