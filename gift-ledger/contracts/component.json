@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "component": "gift-ledger",
+  "baselineCommit": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "source": {
+    "entry": "index.html",
+    "script": "gift-ledger.js",
+    "style": "gift-ledger.css",
+    "art": "assets/gift-ledger.webp",
+    "sha256": {
+      "index.html": "7159bddedbd1a96d7ce56a790e4303d39ea8aaae44876e9dd036867be3ba2c04",
+      "gift-ledger.js": "2072fb498d77ca77a3caa56ebc800339c7a9a975b68886bf8cd4969f23e6ff71",
+      "gift-ledger.css": "80e4a52ee392751a84b4c160277f99a1e8dc3d90cad49d10b650eab51d4f2d44"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/apothecary-gift-ledger",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.1",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.1 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#allocations",
+      "domType": "HTMLDivElement",
+      "event": "generated button click",
+      "behavior": "Per-group +/− adjust count",
+      "markupAttributes": {
+        "id": "allocations"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Restore full count vector",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Snapshot and restore sample counts",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#shelf",
+      "domType": "HTMLDivElement",
+      "state": "12 crates data-kind and symbols",
+      "markupAttributes": {
+        "class": "shelf",
+        "id": "shelf"
+      }
+    },
+    {
+      "selector": "#balance",
+      "domType": "HTMLParagraphElement",
+      "state": "Used and free count",
+      "markupAttributes": {
+        "id": "balance",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#allocations",
+      "domType": "HTMLDivElement",
+      "state": "Generated count rows and disabled actions",
+      "markupAttributes": {
+        "id": "allocations"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n/12 SLOTS",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Change or reverse notice",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Three counts Silk4, Paper3, Jade2, total9 of cap12. Draw always twelve shelf crate elements, grouped by count with data-kind index or empty, text marks S/P/J, balance used/free and summary. Generated plus/minus disabled at shared cap or item zero; change handler also rejects invalid bounds. Accepted change snapshots complete vector; Reset snapshots then restores initial 4,3,2, not all zero. Undo restores last vector including reset, disabled empty history. No actual transactions, storage service or export.",
+  "boundary": "Fictional decorative crate allocation only, no real inventory, payment, physical load, goods, substance or material safety."
+}
