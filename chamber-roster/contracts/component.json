@@ -1,0 +1,66 @@
+{
+  "component": "chamber-roster",
+  "baseline": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "package": "@brajesh31-dev/apothecary-chamber-roster",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "name": {
+      "tag": "input",
+      "attributes": {
+        "value": "Lantern bearer",
+        "maxlength": "30"
+      }
+    },
+    "room": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Garden",
+          "label": "Garden"
+        },
+        {
+          "value": "Archive",
+          "label": "Archive"
+        },
+        {
+          "value": "Hall",
+          "label": "Hall"
+        }
+      ]
+    },
+    "assign": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "rooms": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "chamber-roster.js",
+  "illustration": "assets/chamber-roster.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
