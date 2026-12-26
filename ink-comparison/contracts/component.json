@@ -1,0 +1,65 @@
+{
+  "component": "ink-comparison",
+  "baseline": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "package": "@brajesh31-dev/apothecary-ink-comparison",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "paper": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#fff7df"
+      }
+    },
+    "ink": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#35493b"
+      }
+    },
+    "swap": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "preset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "sample": {
+      "tag": "div",
+      "attributes": {
+        "class": "sample paper"
+      }
+    },
+    "rating": {
+      "tag": "p",
+      "attributes": {}
+    },
+    "ratio": {
+      "tag": "div",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "ink-comparison.js",
+  "illustration": "assets/ink-comparison.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
