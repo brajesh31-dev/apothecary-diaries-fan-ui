@@ -1,53 +1,27 @@
 # Paper Measure
 
-![Original unofficial illustrated Paper Measure palace scene](assets/paper-measure.webp)
+![Original fan-inspired decorative chapter illustration](assets/paper-measure.webp)
 
-Set fictional paper width, locked aspect ratio and border margins to see the exact printable area in a scaled diagram.
+[Usage](USAGE.md) · [Native DOM API](API.md) · [Accessibility](ACCESSIBILITY.md) · [Testing](TESTING.md) · [Integration and distribution](INTEGRATION.md) · [Contract](contracts/component.json) · [Scenario fixtures](tests/fixtures/scenario.json)
 
-**Chapter:** Time & math · Aspect ratio. This is one independently usable, locally controlled document from the unofficial Apothecary Diaries Fan UI.
+## Local model
 
-## Run this component
+Width input effective w clamped50–300, fallback50 for empty/zero/NaN; no rounding before calculation. Height=w×chosen ratio1, .75 or .5. Effective margin min(selected margin,h/2,w/2), inner sides w−2m and h−2m. Default width180/ratio1/margin10 ->160.0×160.0 inner and25600.0mm². For width100 ratio.75 margin10 ->80×55,4400mm². Width50 ratio.5 height25; requested margin20 clamps12.5; inner25×0 area0, no invalid flag. Diagram scale min270/w,220/h, centered in320×270; outer rect and inner rect computed proportionally. Input width field not rewritten to clamped value; requested margin slider not rewritten either, output margin-label effective value. Toy geometry not physical paper, medical/craft safety, print hardware or precise production measurement.
 
-Open [live standalone demo](https://brajesh31-dev.github.io/apothecary-diaries-fan-ui/paper-measure/), or serve the source repository using loopback HTTP. The original document's HTML, CSS, JavaScript, and art are in this folder; it requires no production JavaScript dependencies. Keep assets beside the entrypoint.
+## Worked practice
 
-## Worked interaction
+Set width100 and 4:3 ratio .75 with margin10. Summary100 × 75 MM, area80.0 × 55.0 mm · 4400.0 mm². Select width50, 2:1 ratio .5 and margin20 ->effective12.5 mm and area0. Reset by reloading. No material instructions.
 
-Set width 200, ratio 0.5, margin 10: output 180.0 × 80.0 mm · 14400.0 mm². Diagram scales proportionally.
+This is an independent, unofficial fan-themed demonstration. Artwork frames the code's local interaction and is not part of any MIT license grant for original software. No official artwork, endorsement, real clinical, medical, substance or harmful advice, real services or scientific prediction is implied. The model is purely fictional local UI.
 
-## State and integration contract
+## Developer integration
 
-Width and area are a simple geometric model with independent printable inset. Observable DOM: `#width, #ratio, #margin, #area, #inner`. This recipe is grounded in the existing real browser assertions, not a proposed future behavior.
+Open the complete [standalone page](index.html) and keep its [stylesheet](paper-measure.css), [runtime](paper-measure.js) and original source asset paths. The script runs in its own browser document and its selectors are document-wide; it is not a custom element or importable class. Use iframe isolation for multiple components. Its real inputs and outputs are described in [API](API.md); no synthetic custom event or public constructor is supplied.
 
-The selectors identify real outputs or native controls in this component's standalone document; do not inject its existing script into a shared host DOM. For independent instances, use a separate document or iframe pointed at the installed folder's `index.html` with a meaningful iframe title. A reset or undo must update the visible state and actual model together; refreshing the component creates a new page-local instance. Keyboard users should be able to focus and activate native controls without using the image itself as an input.
+Reserved package identity: `@brajesh31-dev/apothecary-paper-measure@0.1.0` ([manifest](package.json)). Existing illustrated source and historical v0.1.0 records remain separate; [integration guidance](INTEGRATION.md) distinguishes historical v0.1.0 versus the separate proposed exact JS/CSS-only v0.1.1; no new publication is asserted. Public npm remains deferred. MIT applies to original code only ([license](LICENSE)).
 
-## Local illustrated source archive
+## Verification
 
-From the root of the source repository:
+Check exact output at width100 ratio.75; clamp effective margin on small height and inner area zero. No printing or material testing.
 
-```sh
-npm pack ./paper-measure --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-apothecary-paper-measure-0.1.0.tgz --ignore-scripts
-```
-
-The illustrated source manifest is intentionally private. The [public neutral code-only package](https://github.com/users/brajesh31-dev/packages/npm/package/apothecary-paper-measure) was independently verified at v0.1.0. With your authorized GitHub Packages session, install the exact code-only version:
-
-```sh
-npm install @brajesh31-dev/apothecary-paper-measure@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-The [code-only release](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/releases/tag/v0.1.0) also provides the neutral tarball and SHA256SUMS. The automatically generated repository source archives contain illustrated source, not the verified code-only release attachments. Never publish the illustrated local archive to a registry. The main-branch guide is maintained separately from the immutable published version.
-
-## QA
-
-From the source repository root, use the integrity-locked Playwright test runtime and the existing dedicated chapter tests:
-
-```sh
-export PLAYWRIGHT_MODULE="$PWD/tools/test-runtime/node_modules/playwright"
-TEST_ONLY=paper-measure node tools/test-components.cjs
-```
-
-These assertions exercise the real model with fictional inputs at 930, 390, and 320 CSS pixels; the smallest width checks reduced motion. Verify actual image loading and no horizontal overflow. A runtime or download failure is a failure, not a reason to weaken an assertion.
-
-## License and boundaries
-
-Original software MIT; original unofficial fan-inspired illustration and underlying anime property remain excluded. No real-world case records, medical advice or externally synchronized data. [Source catalog](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/catalog.json) · [Design notes](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/DESIGN.md) · [Security policy](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/SECURITY.md) · [Contribution guide](https://github.com/brajesh31-dev/apothecary-diaries-fan-ui/blob/main/CONTRIBUTING.md).
+The documentation audit verified JavaScript syntax without executing it, relative links and the source-derived fixture schema. The scenario data are proposed native interaction checks, not a report that a browser ran them. No new source, artwork, music/audio, export file or public artifact was produced.
