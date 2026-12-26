@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "component": "garden-tiles",
+  "scenario": "Click Tile1 cream with default mirror -> Tile1/6 jade; Undo0; turn mirror off, color gold, paint one; Clear then Undo.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 PAINTED"
+    },
+    {
+      "kind": "count",
+      "selector": "#tiles button",
+      "expected": 24
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Tile 1 cream"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 PAINTED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#tiles button:nth-child(6)",
+          "attribute": "data-color",
+          "expected": "1"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 PAINTED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mirror"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "3"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Tile 2 cream"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 PAINTED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#tiles button:nth-child(2)",
+          "attribute": "data-color",
+          "expected": "3"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 PAINTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 PAINTED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
