@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "component": "witness-timeline",
+  "baselineCommit": "2eb294f36cb8eb6a5cb6b5ae5a3d3024c640412a",
+  "source": {
+    "entry": "index.html",
+    "script": "witness-timeline.js",
+    "style": "witness-timeline.css",
+    "art": "assets/witness-timeline.webp",
+    "sha256": {
+      "index.html": "34f357ca2f8c6504491f646d370d9af09fee5a4266171b3c8bb5c78a25ba5ff2",
+      "witness-timeline.js": "b3bd52e49b39f271ae5e78c38e2302a809a628a54c0e21e1312ffbb19779c79d",
+      "witness-timeline.css": "b8834ee0a476684ce47580919d8893a1c242903262886729f650ffa0754a2fe6"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/apothecary-witness-timeline",
+    "sourceVersion": "0.1.0",
+    "plannedCodeVersion": "0.1.1",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.1 publication",
+    "version": "0.1.0"
+  },
+  "controls": [
+    {
+      "selector": "#event",
+      "domType": "HTMLInputElement",
+      "event": "read on Insert",
+      "behavior": "Description maxlength45 default sample",
+      "markupAttributes": {
+        "id": "event",
+        "maxlength": "45",
+        "value": "Lantern arrived"
+      }
+    },
+    {
+      "selector": "#minute",
+      "domType": "HTMLInputElement",
+      "event": "read on Insert",
+      "behavior": "Integer0–1439, default390",
+      "markupAttributes": {
+        "id": "minute",
+        "type": "number",
+        "min": "0",
+        "max": "1439",
+        "value": "390"
+      }
+    },
+    {
+      "selector": "#insert",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Validate and append unique ID",
+      "markupAttributes": {
+        "id": "insert"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Remove latest insertion by ID",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#events",
+      "domType": "HTMLOListElement",
+      "state": "Time-sorted li with data-minute, formatted time/name",
+      "markupAttributes": {
+        "class": "timeline",
+        "id": "events"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n EVENTS",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Inserted, invalid, or last insertion removed",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Local list starts with three invented records at minutes450,540,660 and increasing IDs1–3. Insert trims nonempty event name; validates nonblank integer minute0–1439. Accepted insertion appends new monotonic ID and tracks it in insertion stack; rendered sorted by minute then ID, not storage order. Undo removes most recently added ID even if sorted earlier, never initial records; disabled when stack empty. Row data-minute is model minute and clock text HH:MM. Duplicate description/time allowed. No reset, export, editing or actual time log.",
+  "boundary": "Fictional scene timeline only, not real testimony, case evidence, actual scheduling or medical advice."
+}
