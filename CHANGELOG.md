@@ -11,3 +11,11 @@
 ### Main-branch documentation follow-up
 
 Expanded each of the 25 chapter guides with its exact source behavior, local archive command, verified public code-only package command, and browser verification guidance. Publication assets remain immutable; main-branch docs reflect the verified history and may be newer than the published archive.
+
+## v0.1.1 — deferred proposed original-code-only edition
+
+- Preserve all 25 existing source controls and 26 visual assets, and keep the prior v0.1.0 release/package versions immutable.
+- Candidate scope is reviewed original JS/CSS and approved code-focused docs/license/metadata; type-only source contracts describe real DOM and fixture outputs, not a JavaScript runtime API. No HTML, imagery, replacement SVGs or example artifacts.
+- Source gallery and historical package evidence remain separate from future exact installed-runtime verification. Three-scope offline variants are preparation only; no npm submission, registry polling or release action now.
+
+This entry describes deferred work, not a release date or public v0.1.1 availability.
