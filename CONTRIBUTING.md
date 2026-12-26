@@ -16,10 +16,16 @@ Clone the repository or use a contributor fork. Preserve the upstream single `ma
 - At 930, 390 and 320 CSS pixels verify image loading, no document overflow, keyboard activation and meaningful status/labels. Where reduced motion applies, the state must be usable without decorative animation.
 - Confirm local exported files match the current model, and that an invalid or boundary input is rejected as intended.
 - Keep all original source tests and test intentionally rejected cases, not just ideal paths. Run the complete suite for shared code and publication changes.
-- Preserve independent local packing/install checks. Original illustrated source manifests remain private; never publish their fan art. Only separately verified neutral code-only archives can be considered for GitHub Packages. No public npm publication is approved.
+- Preserve independent local packing/install checks. Original illustrated source manifests remain private; never publish their fan art. Historical v0.1.0 used neutral geometry/HTML archives. The proposed v0.1.1 candidate is narrower original JS/CSS plus approved code docs/license/metadata only; no markup, art or replacement SVG. Preserve source artwork and existing versions. No public npm submission, registry polling or staging is approved now.
 
 ## Review and merge
 
 Describe the precise source paths, reproduction, browser versions, actual checks and any remaining limitations. Include before/after screenshots only when visual behavior matters and no private data is shown. Independent review and required status checks still apply; do not approve your own work to bypass safeguards. For vulnerabilities, use the [security policy](SECURITY.md) rather than public issue reports. A generated example or test result is not proof of a deployment, release or registry publication; link the actual successful run or verified artifact.
 
 Read [design guidance](DESIGN.md) and the [component catalog](catalog.json) before creating a new chapter.
+
+## Source-native contracts and fictional scope
+
+No baseline chapter exposes a documented custom-element mount or CustomEvent API. A typed observation must describe actual selector and fixture state, not fake methods. Preserve native control IDs, named labels, keyboard behavior and generated outputs. Keep user examples fictional and avoid medical claims, harmful substance/poison guidance, actual evidence or private records.
+
+For a future authorized candidate, validate exact installed JS/CSS response bytes and compatible host fixture behavior; do not confuse source tests with installed archive evidence. The legacy neutral publisher does not prepare the strict new edition. See [packages](docs/PACKAGES.md), [architecture](docs/ARCHITECTURE.md) and [privacy](PRIVACY.md).
