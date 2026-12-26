@@ -30,3 +30,8 @@ Any failed or unavailable browser setup, invalid archive, unexpected path or rig
 ## Source-native and installed archive fixture checks
 
 All 25 controls have independent source-derived native scenario fixtures and selector declarations. The shared runner executes them using silent native interactions at 930, 390 and 320 CSS pixels (smallest viewport requests reduced motion). Installed modes use actual offline archives in a temporary consumer with a matching standalone DOM and no decorative artwork; original JS/CSS byte checks prevent fallback to repository code. Source and installed cases are fictional local UI exercises only. The source-side declarations are not packaged. Test-only dependencies remain separate from the dependency-free runtime.
+
+
+## Verified original-code GitHub preview
+
+The [exact distribution inventory](STAGING-INVENTORY.md) records the 26 verified public GitHub package versions and 26 new named releases, all 78 attachment hashes/sizes and the 52 public npm archives prepared but not submitted. The 25 original controls and all earlier v0.1.0 package versions remain preserved. All source, installed-package, security and live Pages checks passed; the preview contains no illustrated HTML, artwork, media or newly generated type-side documentation.
