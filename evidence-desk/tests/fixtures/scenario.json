@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "component": "evidence-desk",
+  "scenario": "Search silk, pin Silk ribbon, enable only-pinned and reset filters. All six return and pin remains.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 / 6 CLUES"
+    },
+    {
+      "kind": "count",
+      "selector": "#clues .card",
+      "expected": 6
+    },
+    {
+      "kind": "text",
+      "selector": "#pinned",
+      "expected": "TRAY · No pins"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": "silk"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 / 6 CLUES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Pin Silk ribbon"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#pinned",
+          "expected": "TRAY · Silk ribbon"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#clues button",
+          "attribute": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#only"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 / 6 CLUES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#source",
+        "value": "Garden"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 / 6 CLUES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 / 6 CLUES"
+        },
+        {
+          "kind": "text",
+          "selector": "#pinned",
+          "expected": "TRAY · Silk ribbon"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Pin Silk ribbon"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#pinned",
+          "expected": "TRAY · No pins"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
